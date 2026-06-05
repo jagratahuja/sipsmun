@@ -6,7 +6,7 @@ A marketing website for SIPS MUN 2026 built with React and Vite.
 
 ## 🌐 Live Demo
 
-to be added
+Website: https://sipsmun.vercel.app/
 
 ---
 
