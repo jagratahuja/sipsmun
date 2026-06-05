@@ -24,8 +24,18 @@
   font-size: clamp(56px, 9vw, 96px); color: var(--ivory); margin-bottom: 16px;
 }
 .sub { font-size: 17px; color: var(--text-secondary); max-width: 520px; margin: 0 auto; line-height: 1.6; }
-.content { max-width: 1200px; margin: 0 auto; padding: 64px 24px; }
-.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 20px; }
+.content { max-width: 1080px; margin: 0 auto; padding: 64px 24px; }
+.grid {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.row {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: nowrap;
+}
 .card {
   background: var(--charcoal-2);
   border: 1px solid var(--border);
@@ -33,6 +43,8 @@
   padding: 32px;
   display: flex; flex-direction: column; gap: 16px;
   transition: border-color var(--transition), transform var(--transition);
+  width: min(100%, 320px);
+  min-height: 280px;
 }
 .card:hover { border-color: var(--border-gold); transform: translateY(-2px); }
 .cardHead { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
@@ -42,7 +54,7 @@
   font-size: 40px; color: var(--crimson); letter-spacing: 0.04em; line-height: 1;
 }
 .tags { display: flex; gap: 6px; flex-wrap: wrap; }
-.tagBi {
+.tagBi, .tagClass {
   font-size: 10px; font-weight: 600;
   letter-spacing: 0.08em; text-transform: uppercase;
   color: #c084fc;
@@ -50,11 +62,16 @@
   border: 1px solid rgba(192,132,252,0.3);
   padding: 3px 8px; border-radius: 100px;
 }
-.tagDiff {
-  font-size: 10px; font-weight: 600;
+.tagClass { color: var(--ivory); background: rgba(110,29,25,0.18); border-color: rgba(110,29,25,0.36); }
+.tagPress {
+  font-size: 10px; font-weight: 700;
   letter-spacing: 0.08em; text-transform: uppercase;
-  padding: 3px 8px; border-radius: 100px; border: 1px solid;
+  color: #ff6b6b;
+  background: rgba(255,107,107,0.12);
+  border: 1px solid rgba(255,107,107,0.3);
+  padding: 3px 8px; border-radius: 100px;
 }
+.tagSpacer { width: 1px; height: 1px; }
 .audience {
   font-size: 12px; color: var(--text-muted);
   padding: 4px 10px; background: var(--charcoal-4);

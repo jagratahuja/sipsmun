@@ -1,8 +1,8 @@
 :root {
-  --crimson: #6E1D19;
-  --crimson-light: #8B2420;
-  --gold: #F4AD12;
-  --gold-light: #F9C84A;
+  --crimson: #F4AD12;
+  --crimson-light: #F9C84A;
+  --gold: #6E1D19;
+  --gold-light: #8B2420;
   --ivory: #FEFDFC;
   --ivory-dim: #E8E6E3;
   --burgundy: #4A0F0C;
@@ -16,7 +16,7 @@
   --text-secondary: rgba(254, 253, 252, 0.7);
   --text-muted: rgba(254, 253, 252, 0.45);
   --border: rgba(254, 253, 252, 0.08);
-  --border-gold: rgba(244, 173, 18, 0.25);
+  --border-gold: rgba(110, 29, 25, 0.25);
   --font-heading: 'Bebas Neue', sans-serif;
   --font-body: 'Inter', sans-serif;
   --radius-sm: 6px;
@@ -46,6 +46,14 @@ body {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   overflow-x: hidden;
+}
+
+main {
+  padding-top: 102px;
+}
+
+section {
+  scroll-margin-top: 132px;
 }
 
 h1, h2, h3, h4, h5, h6 {

@@ -2,24 +2,49 @@ import { motion } from 'framer-motion';
 import { secretariat } from '../data';
 import styles from './SecretariatPage.module.css';
 
-const palette = ['#6E1D19','#4A0F0C','#511E42','#8B2420','#5A1A35','#3D1515','#6E1D19','#4A0F0C','#511E42','#8B2420','#5A1A35','#3D1515','#6E1D19','#4A0F0C','#511E42'];
+const roleStyles = {
+  'Secretary General': { bg: 'linear-gradient(135deg, #6E1D19 0%, #8B2420 100%)', border: '#9A342F' },
+  'Deputy Secretary General': { bg: 'linear-gradient(135deg, #6E1D19 0%, #8B2420 100%)', border: '#9A342F' },
+  // Director General family -> gold
+  'Director General': { bg: 'linear-gradient(135deg, #F4AD12 0%, #D98A3C 100%)', border: '#D98A3C' },
+  'Deputy Director General': { bg: 'linear-gradient(135deg, #F4AD12 0%, #D98A3C 100%)', border: '#D98A3C' },
+  'Chief of Staff': { bg: 'linear-gradient(135deg, #511E42 0%, #6A3157 100%)', border: '#8B4E76' },
+  'Head of Executive Board Affairs': { bg: 'linear-gradient(135deg, #7B2D28 0%, #A84B42 100%)', border: '#C56B61' },
+  'USG of EB Affairs': { bg: 'linear-gradient(135deg, #7B2D28 0%, #A84B42 100%)', border: '#C56B61' },
+  'Head of Delegate Affairs': { bg: 'linear-gradient(135deg, #8A4A13 0%, #B86C24 100%)', border: '#D98A3C' },
+  'USG of Delegate Affairs': { bg: 'linear-gradient(135deg, #8A4A13 0%, #B86C24 100%)', border: '#D98A3C' },
+  'Head of Logistics': { bg: 'linear-gradient(135deg, #5B3F18 0%, #8B6126 100%)', border: '#B28A45' },
+  'USG of Logistics': { bg: 'linear-gradient(135deg, #5B3F18 0%, #8B6126 100%)', border: '#B28A45' },
+  'Head of Social Media': { bg: 'linear-gradient(135deg, #234A58 0%, #3A6E80 100%)', border: '#5F98AA' },
+  'USG of Social Media': { bg: 'linear-gradient(135deg, #234A58 0%, #3A6E80 100%)', border: '#5F98AA' },
+  'Head of Organizing Committee': { bg: 'linear-gradient(135deg, #2F5C3B 0%, #4B8158 100%)', border: '#75A37F' },
+  'USG of Organizing Committee': { bg: 'linear-gradient(135deg, #2F5C3B 0%, #4B8158 100%)', border: '#75A37F' },
+};
 
-function Card({ initials, name, title, colorIdx, delay }) {
+function resolveRoleStyle(title) {
+  return roleStyles[title] || roleStyles['Head of Executive Board Affairs'];
+}
+
+function Card({ initials, name, title, delay, large }) {
+  const roleStyle = resolveRoleStyle(title);
+  const isLeader = title === 'Secretary General' || title === 'Director General';
   return (
     <motion.div
-      className={styles.card}
+      className={`${styles.card} ${isLeader ? styles.cardLeader : ''} ${large ? styles.cardLeaderLarge : ''}`}
       initial={{ opacity: 0, y: 20 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: '-30px' }}
       transition={{ duration: 0.4, delay }}
       whileHover={{ y: -3, transition: { duration: 0.2 } }}
+      style={{ '--card-border': roleStyle.border }}
     >
-      <div className={styles.avatar} style={{ background: palette[colorIdx % palette.length] }}>
+      <div className={styles.avatar} style={{ background: roleStyle.bg }}>
         {initials}
       </div>
       <div className={styles.info}>
         <span className={styles.name}>{name}</span>
         <span className={styles.title}>{title}</span>
+        {isLeader && <span className={styles.phonePlaceholder}>Phone number coming soon</span>}
       </div>
     </motion.div>
   );
@@ -31,7 +56,7 @@ function Group({ heading, members, startIdx }) {
       <h2 className={styles.groupHeading}>{heading}</h2>
       <div className={styles.grid}>
         {members.map((m, i) => (
-          <Card key={m.name} {...m} colorIdx={startIdx + i} delay={i * 0.06} />
+          <Card key={m.name} {...m} delay={i * 0.06} />
         ))}
       </div>
     </section>
@@ -55,9 +80,24 @@ export default function SecretariatPage() {
       </div>
 
       <div className={styles.content}>
-        <Group heading="Core Team"               members={secretariat.core}  startIdx={0} />
-        <Group heading="Departmental Heads"      members={secretariat.heads} startIdx={5} />
-        <Group heading="Under Secretary Generals" members={secretariat.usgs}  startIdx={10} />
+        <section className={styles.group}>
+          <h2 className={styles.groupHeading}>Core Team</h2>
+          <div className={styles.core}>
+            <div className={styles.coreTop}>
+              {secretariat.core.slice(0, 2).map((m, i) => (
+                <Card key={m.name} {...m} delay={i * 0.06} large />
+              ))}
+            </div>
+            <div className={styles.coreBottom}>
+              {secretariat.core.slice(2).map((m, i) => (
+                <Card key={m.name} {...m} delay={i * 0.06} />
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <Group heading="Departmental Heads" members={secretariat.heads} startIdx={5} />
+        <Group heading="Under Secretary Generals" members={secretariat.usgs} startIdx={10} />
       </div>
     </div>
   );

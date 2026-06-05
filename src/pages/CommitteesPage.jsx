@@ -2,8 +2,6 @@ import { motion } from 'framer-motion';
 import { committees } from '../data';
 import styles from './CommitteesPage.module.css';
 
-const diffColor = { Beginner: '#22C55E', Intermediate: '#F4AD12', Advanced: '#EF4444' };
-
 export default function CommitteesPage() {
   return (
     <div className={styles.page}>
@@ -22,54 +20,83 @@ export default function CommitteesPage() {
 
       <div className={styles.content}>
         <div className={styles.grid}>
-          {committees.map((c, i) => (
-            <motion.article
-              key={c.id}
-              className={styles.card}
-              initial={{ opacity: 0, y: 32 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: '-40px' }}
-              transition={{ duration: 0.5, delay: i * 0.09 }}
-            >
-              <div className={styles.cardHead}>
-                <div className={styles.cardHeadLeft}>
-                  <span className={styles.short}>{c.short}</span>
-                  <div className={styles.tags}>
-                    {c.bilingual && <span className={styles.tagBi}>Bilingual</span>}
-                    {c.difficulty && (
-                      <span
-                        className={styles.tagDiff}
-                        style={{
-                          color: diffColor[c.difficulty],
-                          borderColor: diffColor[c.difficulty] + '44',
-                          background: diffColor[c.difficulty] + '14',
-                        }}
-                      >
-                        {c.difficulty}
-                      </span>
-                    )}
+          <div className={styles.row}>
+            {committees.slice(0, 3).map((c, i) => (
+              <motion.article
+                key={c.id}
+                className={styles.card}
+                initial={{ opacity: 0, y: 32 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, margin: '-40px' }}
+                transition={{ duration: 0.5, delay: i * 0.09 }}
+              >
+                <div className={styles.cardHead}>
+                  <div className={styles.cardHeadLeft}>
+                    <span className={styles.short}>{c.short}</span>
+                    <div className={styles.tags}>
+                      {c.classTag ? <span className={styles.tagClass}>{c.classTag}</span> : c.bilingual ? <span className={styles.tagBi}>Bilingual</span> : <span className={styles.tagSpacer} />}
+                    </div>
                   </div>
                 </div>
+
+                <h2 className={styles.full}>{c.full}</h2>
+
                 {c.audience && <span className={styles.audience}>{c.audience}</span>}
-              </div>
 
-              <h2 className={styles.full}>{c.full}</h2>
+                {c.categories && (
+                  <div className={styles.cats}>
+                    {c.categories.map(cat => (
+                      <span key={cat} className={styles.cat}>{cat}</span>
+                    ))}
+                  </div>
+                )}
 
-              {c.categories && (
-                <div className={styles.cats}>
-                  <span className={styles.catsLabel}>Categories:</span>
-                  {c.categories.map(cat => (
-                    <span key={cat} className={styles.cat}>{cat}</span>
-                  ))}
+                <div className={styles.agendaRow}>
+                  <span className={styles.agendaKey}>Agenda</span>
+                  <span className={styles.agendaVal}>To be announced</span>
                 </div>
-              )}
+              </motion.article>
+            ))}
+          </div>
 
-              <div className={styles.agendaRow}>
-                <span className={styles.agendaKey}>Agenda</span>
-                <span className={styles.agendaVal}>To be announced</span>
-              </div>
-            </motion.article>
-          ))}
+          <div className={styles.row}>
+            {committees.slice(3).map((c, i) => (
+              <motion.article
+                key={c.id}
+                className={styles.card}
+                initial={{ opacity: 0, y: 32 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, margin: '-40px' }}
+                transition={{ duration: 0.5, delay: i * 0.09 }}
+              >
+                <div className={styles.cardHead}>
+                  <div className={styles.cardHeadLeft}>
+                    <span className={styles.short}>{c.short}</span>
+                    <div className={styles.tags}>
+                      {c.classTag ? <span className={styles.tagClass}>{c.classTag}</span> : c.bilingual ? <span className={styles.tagBi}>Bilingual</span> : <span className={styles.tagSpacer} />}
+                    </div>
+                  </div>
+                </div>
+
+                <h2 className={styles.full}>{c.full}</h2>
+
+                {c.audience && <span className={styles.audience}>{c.audience}</span>}
+
+                {c.categories && (
+                  <div className={styles.cats}>
+                    {c.categories.map(cat => (
+                      <span key={cat} className={styles.cat}>{cat}</span>
+                    ))}
+                  </div>
+                )}
+
+                <div className={styles.agendaRow}>
+                  <span className={styles.agendaKey}>Agenda</span>
+                  <span className={styles.agendaVal}>To be announced</span>
+                </div>
+              </motion.article>
+            ))}
+          </div>
         </div>
       </div>
     </div>

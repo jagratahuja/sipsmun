@@ -1,10 +1,10 @@
-.section { padding: 112px 24px; }
-.inner { max-width: 800px; margin: 0 auto; text-align: center; }
+.section { padding: 116px 24px; }
+.inner { max-width: 960px; margin: 0 auto; text-align: center; }
 .label {
   display: block; margin-bottom: 20px;
   font-size: 12px; font-weight: 600;
-  letter-spacing: 0.14em; text-transform: uppercase;
-  color: var(--gold);
+  letter-spacing: 0.16em; text-transform: uppercase;
+  color: var(--crimson);
 }
 .heading {
   font-family: var(--font-heading);

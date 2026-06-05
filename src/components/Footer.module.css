@@ -4,7 +4,7 @@
   padding: 64px 24px 32px;
 }
 .inner {
-  max-width: 1200px;
+  max-width: 1440px;
   margin: 0 auto;
   display: flex;
   justify-content: space-between;
@@ -13,17 +13,18 @@
   border-bottom: 1px solid var(--border);
 }
 .brand { display: flex; flex-direction: column; gap: 10px; }
-.logo { display: flex; align-items: baseline; gap: 6px; }
+.logo { display: flex; align-items: center; gap: 10px; }
+.logoMark {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
 .logoText {
   font-family: var(--font-heading);
   font-size: 26px;
   letter-spacing: 0.08em;
   color: var(--ivory);
-}
-.logoYear {
-  font-family: var(--font-heading);
-  font-size: 20px;
-  color: var(--gold);
 }
 .school { font-size: 13px; color: var(--text-muted); }
 .ig {
@@ -59,7 +60,7 @@
 }
 .fLink:hover { color: var(--gold); }
 .bottom {
-  max-width: 1200px;
+  max-width: 1440px;
   margin: 24px auto 0;
   display: flex;
   align-items: center;
@@ -69,8 +70,19 @@
   font-size: 13px;
   color: var(--text-muted);
 }
-.version { color: var(--charcoal-5); font-family: monospace; font-size: 12px; }
+.bottomCenter {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  text-align: center;
+}
+.version { color: var(--gold); font-family: monospace; font-size: 12px; }
+/* move version to the left */
+.version { order: -1; margin-right: auto; }
 @media (max-width: 640px) {
   .inner { flex-direction: column; gap: 40px; }
-  .bottom { flex-direction: column; align-items: flex-start; gap: 4px; }
+  .bottom { flex-direction: column; align-items: center; gap: 8px; }
+  .bottomCenter { align-items: center; }
 }

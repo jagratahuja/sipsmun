@@ -1,33 +1,45 @@
-.section { padding: 96px 24px; }
-.inner { max-width: 640px; margin: 0 auto; }
+.section { padding: 100px 24px; }
+.inner { max-width: 1320px; margin: 0 auto; }
 .header { text-align: center; margin-bottom: 64px; }
 .label {
   display: block; margin-bottom: 12px;
   font-size: 12px; font-weight: 600;
-  letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold);
+  letter-spacing: 0.14em; text-transform: uppercase; color: var(--crimson);
 }
 .heading {
   font-family: var(--font-heading);
   font-size: clamp(36px, 5vw, 60px); color: var(--ivory);
 }
-.track { display: flex; flex-direction: column; }
-.row { display: flex; gap: 20px; align-items: flex-start; }
-.spine {
-  display: flex; flex-direction: column; align-items: center;
-  flex-shrink: 0; padding-top: 4px;
+.track {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+}
+.row { display: flex; }
+.card {
+  width: 100%;
+  min-height: 176px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 24px;
+  border-radius: var(--radius-lg);
+  background: linear-gradient(180deg, rgba(26,26,26,0.96), rgba(18,18,18,0.96));
+  border: 1px solid rgba(255,255,255,0.08);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,0.03);
+}
+.cardTop {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  color: var(--text-muted);
 }
 .dot {
-  width: 12px; height: 12px; border-radius: 50%;
-  border: 2px solid var(--border);
-  background: var(--charcoal-3); flex-shrink: 0;
-  transition: border-color var(--transition), background var(--transition);
+  width: 14px; height: 14px; border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 0 6px color-mix(in srgb, var(--accent) 18%, transparent);
+  flex-shrink: 0;
 }
-.dotDone { border-color: var(--gold); background: var(--gold); }
-.line {
-  width: 1px; flex: 1; min-height: 48px;
-  background: var(--border); margin: 6px 0;
-}
-.content { padding-bottom: 40px; display: flex; flex-direction: column; gap: 4px; }
-.row:last-child .content { padding-bottom: 0; }
-.milLabel { font-size: 17px; font-weight: 600; color: var(--ivory); }
-.milDate { font-size: 14px; color: var(--text-muted); }
+.content { display: flex; flex-direction: column; gap: 6px; }
+.milLabel { font-size: 20px; font-weight: 600; color: var(--ivory); }
+.milDate { font-size: 13px; color: var(--text-secondary); }
+.milSub { font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-muted); }

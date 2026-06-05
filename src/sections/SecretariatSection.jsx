@@ -3,12 +3,26 @@ import { Link } from 'react-router-dom';
 import { secretariat } from '../data';
 import styles from './SecretariatSection.module.css';
 
-const palette = ['#6E1D19','#4A0F0C','#511E42','#8B2420','#5A1A35'];
+const rolePalette = {
+  'Secretary General': { bg: '#6E1D19', border: '#9A342F' },
+  'Deputy Secretary General': { bg: '#6E1D19', border: '#9A342F' },
+  'Director General': { bg: '#4A0F0C', border: '#7D1E18' },
+  'Deputy Director General': { bg: '#4A0F0C', border: '#7D1E18' },
+  'Chief of Staff': { bg: '#511E42', border: '#7B3667' },
+  'Head of Executive Board Affairs': { bg: '#7B2D28', border: '#A94A44' },
+  'Head of Delegate Affairs': { bg: '#8A4A13', border: '#B86C24' },
+  'Head of Logistics': { bg: '#5B3F18', border: '#8B6126' },
+  'Head of Social Media': { bg: '#234A58', border: '#3A6E80' },
+  'Head of Organizing Committee': { bg: '#2F5C3B', border: '#4B8158' },
+};
 
-function Card({ initials, name, title, idx }) {
+function Card({ initials, name, title }) {
+  const role = rolePalette[title] || rolePalette['Head of Executive Board Affairs'];
+  const leader = title === 'Secretary General' || title === 'Director General';
+  const large = arguments[0].large;
   return (
-    <div className={styles.card}>
-      <div className={styles.avatar} style={{ background: palette[idx % palette.length] }}>
+    <div className={`${styles.card} ${leader ? styles.cardLeader : ''} ${large ? styles.cardLeaderLarge : ''}`} style={{ '--card-border': role.border }}>
+      <div className={styles.avatar} style={{ background: role.bg }}>
         {initials}
       </div>
       <div className={styles.info}>
@@ -35,21 +49,38 @@ export default function SecretariatSection() {
         </motion.div>
 
         <div className={styles.grid}>
-          {secretariat.core.map((m, i) => (
-            <motion.div
-              key={m.name}
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: '-40px' }}
-              transition={{ duration: 0.5, delay: i * 0.08 }}
-            >
-              <Card {...m} idx={i} />
-            </motion.div>
-          ))}
+          <div className={styles.core}>
+            <div className={styles.coreTop}>
+              {secretariat.core.slice(0,2).map((m, i) => (
+                <motion.div
+                  key={m.name}
+                  initial={{ opacity: 0, y: 20 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true, margin: '-40px' }}
+                  transition={{ duration: 0.5, delay: i * 0.08 }}
+                >
+                  <Card {...m} large />
+                </motion.div>
+              ))}
+            </div>
+            <div className={styles.coreBottom}>
+              {secretariat.core.slice(2).map((m, i) => (
+                <motion.div
+                  key={m.name}
+                  initial={{ opacity: 0, y: 20 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true, margin: '-40px' }}
+                  transition={{ duration: 0.5, delay: i * 0.08 }}
+                >
+                  <Card {...m} />
+                </motion.div>
+              ))}
+            </div>
+          </div>
         </div>
 
         <div className={styles.ctaRow}>
-          <Link to="/secretariat" className={styles.cta}>Meet the Full Secretariat</Link>
+          <Link to="/secretariat" className={styles.cta}>Meet the Full Team</Link>
         </div>
       </div>
     </section>

@@ -1,29 +1,38 @@
 .section { padding: 96px 24px; }
-.inner { max-width: 800px; margin: 0 auto; text-align: center; }
+.inner { max-width: 980px; margin: 0 auto; text-align: center; }
 .header { margin-bottom: 56px; }
+.section {
+  /* keep original palette for Resources section */
+  --crimson: #6E1D19;
+  --crimson-light: #8B2420;
+  --gold: #F4AD12;
+  --gold-light: #F9C84A;
+  --border-gold: rgba(244,173,18,0.25);
+}
 .label {
   display: block; margin-bottom: 12px;
   font-size: 12px; font-weight: 600;
-  letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold);
+  letter-spacing: 0.14em; text-transform: uppercase; color: var(--crimson);
 }
 .heading {
   font-family: var(--font-heading);
   font-size: clamp(36px, 5vw, 60px); color: var(--ivory);
 }
 .soon {
-  background: var(--charcoal-2);
-  border: 1px dashed var(--border);
+  background: linear-gradient(180deg, rgba(74,15,12,0.34), rgba(18,18,18,0.96));
+  border: 1px solid rgba(110,29,25,0.35);
   border-radius: var(--radius-xl);
-  padding: 64px 48px;
+  padding: 72px 48px;
   display: flex; flex-direction: column; align-items: center; gap: 16px;
 }
-.soonIcon { color: var(--text-muted); margin-bottom: 8px; }
+.soonIcon { color: var(--crimson); margin-bottom: 8px; }
 .soonTitle {
   font-family: var(--font-heading);
-  font-size: 32px; color: var(--text-secondary); letter-spacing: 0.04em;
+  font-size: clamp(40px, 5vw, 72px); color: var(--ivory); letter-spacing: 0.04em;
+  line-height: 0.95;
 }
 .soonBody {
-  font-size: 15px; color: var(--text-muted);
+  font-size: 16px; color: var(--text-secondary);
   max-width: 400px; line-height: 1.6;
 }
 .cards { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; }
@@ -42,8 +51,8 @@
   padding: 8px 20px; border-radius: var(--radius-sm);
   transition: background var(--transition), transform var(--transition);
 }
-.dlBtn { color: var(--gold); border: 1px solid var(--border-gold); }
-.dlBtn:hover { background: rgba(244,173,18,0.1); transform: translateY(-1px); }
+.dlBtn { color: var(--ivory); border: 1px solid rgba(110,29,25,0.4); background: rgba(110,29,25,0.14); }
+.dlBtn:hover { background: rgba(110,29,25,0.24); transform: translateY(-1px); }
 .applyBtn {
   background: var(--crimson); color: var(--ivory);
   border: 1px solid var(--crimson-light);

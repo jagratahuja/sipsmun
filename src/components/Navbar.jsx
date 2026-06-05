@@ -3,8 +3,11 @@ import { NavLink } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import styles from './Navbar.module.css';
 
+const logoSrc = '/assets/School%20Logo-Photoroom.png';
+
 const links = [
   { to: '/',            label: 'Home' },
+  { to: '/about',       label: 'About' },
   { to: '/committees',  label: 'Committees' },
   { to: '/secretariat', label: 'Secretariat' },
   { to: '/contact',     label: 'Contact' },
@@ -25,19 +28,24 @@ export default function Navbar() {
     return () => { document.body.style.overflow = ''; };
   }, [open]);
 
+  const closeMenu = () => setOpen(false);
+
   return (
     <header className={`${styles.nav} ${scrolled ? styles.scrolled : ''}`}>
       <div className={styles.inner}>
-        <NavLink to="/" className={styles.logo} onClick={() => setOpen(false)}>
-          <span className={styles.logoText}>SIPS MUN</span>
-          <span className={styles.logoYear}>2026</span>
+        <NavLink to="/" className={styles.logo} onClick={closeMenu}>
+          <img className={styles.logoMark} src={logoSrc} alt="Shah International School" />
+          <span className={styles.logoText}>SIPS MUN 2026</span>
         </NavLink>
 
         <nav className={styles.desktop}>
           {links.map(({ to, label }) => (
             <NavLink
-              key={to} to={to} end={to === '/'}
+              key={to}
+              to={to}
+              end={to === '/'}
               className={({ isActive }) => `${styles.link} ${isActive ? styles.active : ''}`}
+              onClick={closeMenu}
             >
               {label}
             </NavLink>
@@ -74,7 +82,7 @@ export default function Navbar() {
                 <NavLink
                   to={to} end={to === '/'}
                   className={({ isActive }) => `${styles.mLink} ${isActive ? styles.mActive : ''}`}
-                  onClick={() => setOpen(false)}
+                  onClick={closeMenu}
                 >
                   {label}
                 </NavLink>

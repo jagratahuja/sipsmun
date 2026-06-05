@@ -13,8 +13,8 @@ export default function Timeline() {
           viewport={{ once: true, margin: '-60px' }}
           transition={{ duration: 0.5 }}
         >
-          <span className={styles.label}>Timeline</span>
-          <h2 className={styles.heading}>Conference Journey</h2>
+          <span className={styles.label}>Schedule</span>
+          <h2 className={styles.heading}>Timeline (Tentative)</h2>
         </motion.div>
 
         <div className={styles.track}>
@@ -26,14 +26,17 @@ export default function Timeline() {
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true, margin: '-40px' }}
               transition={{ duration: 0.5, delay: i * 0.1 }}
+              style={{ '--accent': item.accent }}
             >
-              <div className={styles.spine}>
-                <div className={`${styles.dot} ${item.status === 'done' ? styles.dotDone : ''}`} />
-                {i < timeline.length - 1 && <div className={styles.line} />}
-              </div>
-              <div className={styles.content}>
-                <span className={styles.milLabel}>{item.label}</span>
-                <span className={styles.milDate}>{item.date}</span>
+              <div className={styles.card}>
+                <div className={styles.cardTop}>
+                  <span className={styles.dot} />
+                  <span className={styles.milDate}>{item.date}</span>
+                </div>
+                <div className={styles.content}>
+                  <span className={styles.milLabel}>{item.label}</span>
+                  <span className={styles.milSub}>Milestone</span>
+                </div>
               </div>
             </motion.div>
           ))}

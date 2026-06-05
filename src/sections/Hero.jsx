@@ -21,20 +21,10 @@ export default function Hero() {
 
       <div className={styles.content}>
         <motion.div
-          className={styles.badge}
-          initial={{ opacity: 0, y: 16 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.1 }}
-        >
-          <span className={styles.dot} />
-          {conference.dates}
-        </motion.div>
-
-        <motion.div
           className={styles.title}
           initial={{ opacity: 0, y: 28 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.7, delay: 0.2 }}
+          transition={{ duration: 0.7, delay: 0.1 }}
         >
           <span className={styles.titleSub}>Shah International School Presents</span>
           <span className={styles.titleMain}>SIPS MUN</span>
@@ -42,19 +32,19 @@ export default function Hero() {
         </motion.div>
 
         <motion.p
-          className={styles.venue}
+          className={styles.dateOnly}
           initial={{ opacity: 0, y: 12 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.4 }}
+          transition={{ duration: 0.6, delay: 0.25 }}
         >
-          {conference.venue}&ensp;·&ensp;{conference.dates}
+          {conference.dates}
         </motion.p>
 
         <motion.div
           className={styles.ctas}
           initial={{ opacity: 0, y: 12 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.55 }}
+          transition={{ duration: 0.6, delay: 0.4 }}
         >
           <a href={cta.primary.href} className={styles.btnPrimary}>
             {cta.primary.label}
@@ -69,15 +59,6 @@ export default function Hero() {
           </a>
         </motion.div>
 
-        <motion.div
-          className={styles.scrollHint}
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ duration: 0.6, delay: 1.4 }}
-        >
-          <div className={styles.scrollLine} />
-          <span>Scroll</span>
-        </motion.div>
       </div>
     </section>
   );

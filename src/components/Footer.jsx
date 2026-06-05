@@ -2,11 +2,15 @@ import { NavLink } from 'react-router-dom';
 import { conference } from '../data';
 import styles from './Footer.module.css';
 
+const logoSrc = '/assets/School%20Logo-Photoroom.png';
+
 const navLinks = [
   { to: '/', label: 'Home' },
+  { to: '/about', label: 'About' },
   { to: '/committees', label: 'Committees' },
   { to: '/secretariat', label: 'Secretariat' },
   { to: '/contact', label: 'Contact' },
+  { to: '/privacy-policy', label: 'Privacy Policy' },
 ];
 
 export default function Footer() {
@@ -15,8 +19,8 @@ export default function Footer() {
       <div className={styles.inner}>
         <div className={styles.brand}>
           <div className={styles.logo}>
-            <span className={styles.logoText}>SIPS MUN</span>
-            <span className={styles.logoYear}>2026</span>
+            <img className={styles.logoMark} src={logoSrc} alt="Shah International School" />
+            <span className={styles.logoText}>SIPS MUN 2026</span>
           </div>
           <p className={styles.school}>Shah International School</p>
           <a
@@ -38,9 +42,11 @@ export default function Footer() {
         </nav>
       </div>
       <div className={styles.bottom}>
-        <span>Built with ♥ by Jagrat Ahuja</span>
-        <span>© 2026 All rights reserved.</span>
-        <span className={styles.version}>v2.0</span>
+        <div className={styles.bottomCenter}>
+          <span>Built with &hearts; by Jagrat Ahuja</span>
+          <span>© 2026 SIPS MUN. All Rights Reserved.</span>
+        </div>
+        <span className={styles.version}>v1.0</span>
       </div>
     </footer>
   );

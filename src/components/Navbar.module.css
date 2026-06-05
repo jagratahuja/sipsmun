@@ -2,6 +2,7 @@
   position: fixed;
   top: 0; left: 0; right: 0;
   z-index: 100;
+  padding-top: 10px;
   border-bottom: 1px solid transparent;
   transition: background var(--transition), border-color var(--transition), backdrop-filter var(--transition);
 }
@@ -12,37 +13,41 @@
   border-bottom-color: var(--border);
 }
 .inner {
-  max-width: 1200px;
+  max-width: 1440px;
   margin: 0 auto;
   padding: 0 24px;
-  height: 68px;
+  min-height: 92px;
   display: flex;
+  flex-direction: column;
   align-items: center;
-  justify-content: space-between;
+  justify-content: center;
+  gap: 14px;
 }
 .logo {
   display: flex;
-  align-items: baseline;
-  gap: 6px;
+  align-items: center;
+  gap: 12px;
+}
+.logoMark {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+  flex-shrink: 0;
 }
 .logoText {
   font-family: var(--font-heading);
-  font-size: 24px;
+  font-size: 29px;
   letter-spacing: 0.08em;
   color: var(--ivory);
   transition: color var(--transition-fast);
-}
-.logoYear {
-  font-family: var(--font-heading);
-  font-size: 18px;
-  color: var(--gold);
-  letter-spacing: 0.04em;
 }
 .logo:hover .logoText { color: var(--gold); }
 .desktop {
   display: flex;
   align-items: center;
-  gap: 4px;
+  justify-content: center;
+  gap: 6px;
+  flex-wrap: wrap;
 }
 .link {
   font-size: 14px;
@@ -96,6 +101,7 @@
 .mLink:last-child { border-bottom: none; }
 .mLink:hover, .mActive { color: var(--gold); }
 @media (max-width: 768px) {
+  .inner { align-items: stretch; }
   .desktop { display: none; }
   .burger { display: flex; }
 }

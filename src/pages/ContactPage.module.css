@@ -25,11 +25,11 @@
 }
 .sub { font-size: 17px; color: var(--text-secondary); line-height: 1.6; }
 .content {
-  max-width: 800px; margin: 0 auto;
+  max-width: 1120px; margin: 0 auto;
   padding: 64px 24px;
   display: flex; flex-direction: column; gap: 48px;
 }
-.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; }
 .card {
   display: flex; align-items: center; gap: 20px;
   padding: 28px 24px;
@@ -37,19 +37,36 @@
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
   transition: border-color var(--transition);
+  flex-direction: column;
+  text-align: center;
+}
+.addressCard {
+  grid-column: 1 / -1;
 }
 .card:not(.cardDim):hover { border-color: var(--border-gold); }
 .cardDim { opacity: 0.6; }
-.cardIcon { color: var(--gold); flex-shrink: 0; opacity: 0.8; }
-.cardInfo { display: flex; flex-direction: column; gap: 4px; }
+.cardIcon { color: var(--gold); flex-shrink: 0; opacity: 0.8; margin-bottom: 8px; }
+.cardInfo { display: flex; flex-direction: column; gap: 4px; align-items: center; }
 .cardLabel {
   font-size: 11px; font-weight: 600;
   letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-muted);
 }
-.cardValue { font-size: 15px; font-weight: 500; color: var(--text-primary); }
+.cardValue {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
 .cardValueLink { transition: color var(--transition-fast); }
 .cardValueLink:hover { color: var(--gold); }
 .cardValueMuted { color: var(--text-muted); font-style: italic; }
+.cardAddress {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
 .notice {
   background: var(--charcoal-2);
   border: 1px solid var(--border);
@@ -57,6 +74,23 @@
   padding: 36px 32px;
   display: flex; flex-direction: column; align-items: center;
   gap: 20px; text-align: center;
+}
+.centerRow {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  align-items: stretch;
+  /* reduce vertical gap between the main cards grid and this centered row */
+  margin-top: -32px;
+}
+.centerRow .card {
+  flex: 0 0 360px;
+  text-align: center;
+}
+
+@media (max-width: 780px) {
+  .centerRow { margin-top: 0; flex-direction: column; gap: 12px; }
+  .centerRow .card { flex: 1 1 auto; width: 100%; }
 }
 .notice p {
   font-size: 15px; color: var(--text-secondary);

@@ -5,7 +5,7 @@
   align-items: center;
   justify-content: center;
   overflow: hidden;
-  padding: 100px 24px 80px;
+  padding: 64px 24px 64px;
 }
 .bg { position: absolute; inset: 0; z-index: 0; }
 .orb1 {
@@ -42,40 +42,18 @@
 .content {
   position: relative; z-index: 1;
   text-align: center;
-  max-width: 900px; width: 100%;
-}
-.badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  font-size: 13px; font-weight: 500;
-  letter-spacing: 0.06em; text-transform: uppercase;
-  color: var(--gold);
-  background: rgba(244,173,18,0.1);
-  border: 1px solid rgba(244,173,18,0.25);
-  padding: 6px 16px;
-  border-radius: 100px;
-  margin-bottom: 32px;
-}
-.dot {
-  width: 6px; height: 6px;
-  background: var(--gold); border-radius: 50%;
-  animation: pulse 2s ease-in-out infinite;
-}
-@keyframes pulse {
-  0%, 100% { opacity: 1; transform: scale(1); }
-  50% { opacity: 0.5; transform: scale(0.8); }
+  max-width: 1120px; width: 100%;
 }
 .title {
   display: flex; flex-direction: column; align-items: center;
-  gap: 0; margin-bottom: 24px;
+  gap: 0; margin-bottom: 18px;
 }
 .titleSub {
   font-family: var(--font-body);
-  font-size: 13px; font-weight: 400;
+  font-size: 16px; font-weight: 500;
   letter-spacing: 0.12em; text-transform: uppercase;
   color: var(--text-muted);
-  margin-bottom: 8px;
+  margin-bottom: 10px;
 }
 .titleMain {
   font-family: var(--font-heading);
@@ -92,9 +70,10 @@
   letter-spacing: 0.16em;
   line-height: 1.1;
 }
-.venue {
-  font-size: 15px; color: var(--text-secondary);
-  margin-bottom: 48px; letter-spacing: 0.04em;
+.dateOnly {
+  font-size: 18px; color: var(--ivory);
+  margin-bottom: 38px; letter-spacing: 0.1em;
+  text-transform: uppercase;
 }
 .ctas {
   display: flex; align-items: center; justify-content: center;
@@ -128,24 +107,9 @@
   border-color: rgba(254,253,252,0.2);
   transform: translateY(-1px);
 }
-.scrollHint {
-  position: absolute; bottom: -16px; left: 50%;
-  transform: translateX(-50%);
-  display: flex; flex-direction: column; align-items: center;
-  gap: 8px;
-  font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase;
-  color: var(--text-muted);
-}
-.scrollLine {
-  width: 1px; height: 48px;
-  background: linear-gradient(to bottom, transparent, var(--gold), transparent);
-  animation: scrollAnim 2s ease-in-out infinite;
-}
-@keyframes scrollAnim {
-  0%, 100% { opacity: 0.4; }
-  50% { opacity: 1; }
-}
 @media (max-width: 640px) {
   .ctas { flex-direction: column; width: 100%; }
   .btnPrimary, .btnSecondary { width: 100%; max-width: 320px; }
+  .titleSub { font-size: 14px; }
+  .dateOnly { font-size: 15px; letter-spacing: 0.08em; }
 }

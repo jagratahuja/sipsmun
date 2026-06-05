@@ -1,0 +1,58 @@
+.page {
+  padding-top: 68px;
+  min-height: 100svh;
+}
+
+.hero {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 96px 24px 48px;
+  text-align: center;
+}
+
+.label {
+  display: block;
+  margin-bottom: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--crimson);
+}
+
+.heading {
+  font-family: var(--font-heading);
+  font-size: clamp(56px, 8vw, 92px);
+  color: var(--ivory);
+}
+
+.sub {
+  margin-top: 12px;
+  font-size: 16px;
+  color: var(--text-secondary);
+}
+
+.content {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 24px 96px;
+}
+
+.card {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  background: linear-gradient(180deg, rgba(26,26,26,0.96), rgba(18,18,18,0.96));
+  padding: 36px;
+}
+
+.card h2 {
+  font-family: var(--font-heading);
+  font-size: 34px;
+  color: var(--ivory);
+  margin-bottom: 12px;
+}
+
+.card p {
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
