@@ -1,0 +1,51 @@
+.section { padding: 96px 24px; }
+.inner { max-width: 800px; margin: 0 auto; text-align: center; }
+.header { margin-bottom: 56px; }
+.label {
+  display: block; margin-bottom: 12px;
+  font-size: 12px; font-weight: 600;
+  letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold);
+}
+.heading {
+  font-family: var(--font-heading);
+  font-size: clamp(36px, 5vw, 60px); color: var(--ivory);
+}
+.soon {
+  background: var(--charcoal-2);
+  border: 1px dashed var(--border);
+  border-radius: var(--radius-xl);
+  padding: 64px 48px;
+  display: flex; flex-direction: column; align-items: center; gap: 16px;
+}
+.soonIcon { color: var(--text-muted); margin-bottom: 8px; }
+.soonTitle {
+  font-family: var(--font-heading);
+  font-size: 32px; color: var(--text-secondary); letter-spacing: 0.04em;
+}
+.soonBody {
+  font-size: 15px; color: var(--text-muted);
+  max-width: 400px; line-height: 1.6;
+}
+.cards { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; }
+.resCard {
+  display: flex; flex-direction: column; align-items: center;
+  gap: 12px; padding: 36px 32px;
+  background: var(--charcoal-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  min-width: 200px;
+}
+.resIcon { font-size: 32px; }
+.resName { font-size: 15px; font-weight: 600; color: var(--ivory); }
+.dlBtn, .applyBtn {
+  font-size: 13px; font-weight: 500;
+  padding: 8px 20px; border-radius: var(--radius-sm);
+  transition: background var(--transition), transform var(--transition);
+}
+.dlBtn { color: var(--gold); border: 1px solid var(--border-gold); }
+.dlBtn:hover { background: rgba(244,173,18,0.1); transform: translateY(-1px); }
+.applyBtn {
+  background: var(--crimson); color: var(--ivory);
+  border: 1px solid var(--crimson-light);
+}
+.applyBtn:hover { background: var(--crimson-light); transform: translateY(-1px); }

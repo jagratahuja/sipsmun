@@ -1,0 +1,33 @@
+.section { padding: 96px 24px; }
+.inner { max-width: 640px; margin: 0 auto; }
+.header { text-align: center; margin-bottom: 64px; }
+.label {
+  display: block; margin-bottom: 12px;
+  font-size: 12px; font-weight: 600;
+  letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold);
+}
+.heading {
+  font-family: var(--font-heading);
+  font-size: clamp(36px, 5vw, 60px); color: var(--ivory);
+}
+.track { display: flex; flex-direction: column; }
+.row { display: flex; gap: 20px; align-items: flex-start; }
+.spine {
+  display: flex; flex-direction: column; align-items: center;
+  flex-shrink: 0; padding-top: 4px;
+}
+.dot {
+  width: 12px; height: 12px; border-radius: 50%;
+  border: 2px solid var(--border);
+  background: var(--charcoal-3); flex-shrink: 0;
+  transition: border-color var(--transition), background var(--transition);
+}
+.dotDone { border-color: var(--gold); background: var(--gold); }
+.line {
+  width: 1px; flex: 1; min-height: 48px;
+  background: var(--border); margin: 6px 0;
+}
+.content { padding-bottom: 40px; display: flex; flex-direction: column; gap: 4px; }
+.row:last-child .content { padding-bottom: 0; }
+.milLabel { font-size: 17px; font-weight: 600; color: var(--ivory); }
+.milDate { font-size: 14px; color: var(--text-muted); }

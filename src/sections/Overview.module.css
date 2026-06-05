@@ -1,0 +1,22 @@
+.section { padding: 112px 24px; }
+.inner { max-width: 800px; margin: 0 auto; text-align: center; }
+.label {
+  display: block; margin-bottom: 20px;
+  font-size: 12px; font-weight: 600;
+  letter-spacing: 0.14em; text-transform: uppercase;
+  color: var(--gold);
+}
+.heading {
+  font-family: var(--font-heading);
+  font-size: clamp(40px, 6vw, 72px);
+  color: var(--ivory);
+  margin-bottom: 28px;
+  line-height: 1.05;
+}
+.accent { color: var(--gold); }
+.body {
+  font-size: 18px; line-height: 1.7;
+  color: var(--text-secondary);
+  max-width: 640px; margin: 0 auto;
+}
+@media (max-width: 640px) { .body { font-size: 16px; } }

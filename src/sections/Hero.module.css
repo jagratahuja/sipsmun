@@ -1,0 +1,151 @@
+.hero {
+  position: relative;
+  min-height: 100svh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 100px 24px 80px;
+}
+.bg { position: absolute; inset: 0; z-index: 0; }
+.orb1 {
+  position: absolute;
+  width: 600px; height: 600px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(110,29,25,0.35) 0%, transparent 70%);
+  top: -100px; left: -150px;
+}
+.orb2 {
+  position: absolute;
+  width: 500px; height: 500px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(81,30,66,0.25) 0%, transparent 70%);
+  bottom: -100px; right: -100px;
+}
+.orb3 {
+  position: absolute;
+  width: 300px; height: 300px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(244,173,18,0.08) 0%, transparent 70%);
+  top: 40%; left: 50%;
+  transform: translate(-50%, -50%);
+}
+.grid {
+  position: absolute; inset: 0;
+  background-image:
+    linear-gradient(rgba(254,253,252,0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(254,253,252,0.025) 1px, transparent 1px);
+  background-size: 80px 80px;
+  mask-image: radial-gradient(ellipse at center, rgba(0,0,0,0.6) 0%, transparent 75%);
+  -webkit-mask-image: radial-gradient(ellipse at center, rgba(0,0,0,0.6) 0%, transparent 75%);
+}
+.content {
+  position: relative; z-index: 1;
+  text-align: center;
+  max-width: 900px; width: 100%;
+}
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px; font-weight: 500;
+  letter-spacing: 0.06em; text-transform: uppercase;
+  color: var(--gold);
+  background: rgba(244,173,18,0.1);
+  border: 1px solid rgba(244,173,18,0.25);
+  padding: 6px 16px;
+  border-radius: 100px;
+  margin-bottom: 32px;
+}
+.dot {
+  width: 6px; height: 6px;
+  background: var(--gold); border-radius: 50%;
+  animation: pulse 2s ease-in-out infinite;
+}
+@keyframes pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.5; transform: scale(0.8); }
+}
+.title {
+  display: flex; flex-direction: column; align-items: center;
+  gap: 0; margin-bottom: 24px;
+}
+.titleSub {
+  font-family: var(--font-body);
+  font-size: 13px; font-weight: 400;
+  letter-spacing: 0.12em; text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 8px;
+}
+.titleMain {
+  font-family: var(--font-heading);
+  font-size: clamp(96px, 18vw, 200px);
+  line-height: 0.9;
+  letter-spacing: 0.04em;
+  color: var(--ivory);
+  text-shadow: 0 0 80px rgba(110,29,25,0.4);
+}
+.titleYear {
+  font-family: var(--font-heading);
+  font-size: clamp(40px, 8vw, 88px);
+  color: var(--gold);
+  letter-spacing: 0.16em;
+  line-height: 1.1;
+}
+.venue {
+  font-size: 15px; color: var(--text-secondary);
+  margin-bottom: 48px; letter-spacing: 0.04em;
+}
+.ctas {
+  display: flex; align-items: center; justify-content: center;
+  gap: 16px; flex-wrap: wrap;
+}
+.btnPrimary {
+  display: inline-flex; align-items: center; justify-content: center;
+  padding: 14px 32px;
+  background: var(--crimson); color: var(--ivory);
+  font-size: 15px; font-weight: 600; letter-spacing: 0.04em;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--crimson-light);
+  transition: background var(--transition), transform var(--transition), box-shadow var(--transition);
+}
+.btnPrimary:hover {
+  background: var(--crimson-light);
+  transform: translateY(-1px);
+  box-shadow: 0 8px 24px rgba(110,29,25,0.4);
+}
+.btnSecondary {
+  display: inline-flex; align-items: center; justify-content: center;
+  padding: 13px 28px;
+  background: transparent; color: var(--ivory);
+  font-size: 15px; font-weight: 500; letter-spacing: 0.04em;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  transition: background var(--transition), border-color var(--transition), transform var(--transition);
+}
+.btnSecondary:hover {
+  background: rgba(254,253,252,0.06);
+  border-color: rgba(254,253,252,0.2);
+  transform: translateY(-1px);
+}
+.scrollHint {
+  position: absolute; bottom: -16px; left: 50%;
+  transform: translateX(-50%);
+  display: flex; flex-direction: column; align-items: center;
+  gap: 8px;
+  font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase;
+  color: var(--text-muted);
+}
+.scrollLine {
+  width: 1px; height: 48px;
+  background: linear-gradient(to bottom, transparent, var(--gold), transparent);
+  animation: scrollAnim 2s ease-in-out infinite;
+}
+@keyframes scrollAnim {
+  0%, 100% { opacity: 0.4; }
+  50% { opacity: 1; }
+}
+@media (max-width: 640px) {
+  .ctas { flex-direction: column; width: 100%; }
+  .btnPrimary, .btnSecondary { width: 100%; max-width: 320px; }
+}

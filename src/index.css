@@ -1,0 +1,82 @@
+:root {
+  --crimson: #6E1D19;
+  --crimson-light: #8B2420;
+  --gold: #F4AD12;
+  --gold-light: #F9C84A;
+  --ivory: #FEFDFC;
+  --ivory-dim: #E8E6E3;
+  --burgundy: #4A0F0C;
+  --purple: #511E42;
+  --charcoal: #121212;
+  --charcoal-2: #1A1A1A;
+  --charcoal-3: #222222;
+  --charcoal-4: #2A2A2A;
+  --charcoal-5: #333333;
+  --text-primary: #FEFDFC;
+  --text-secondary: rgba(254, 253, 252, 0.7);
+  --text-muted: rgba(254, 253, 252, 0.45);
+  --border: rgba(254, 253, 252, 0.08);
+  --border-gold: rgba(244, 173, 18, 0.25);
+  --font-heading: 'Bebas Neue', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-xl: 32px;
+  --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-fast: 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--charcoal);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  line-height: 1.1;
+  letter-spacing: 0.02em;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-family: var(--font-body);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+::selection {
+  background: var(--gold);
+  color: var(--charcoal);
+}
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--charcoal-2); }
+::-webkit-scrollbar-thumb { background: var(--charcoal-5); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--crimson); }
