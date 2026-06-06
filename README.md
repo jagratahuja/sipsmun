@@ -103,9 +103,15 @@ This project demonstrates:
 
 ## 🔢 Version
 
-Current Version: v1.0
+Current Version: v1.1
 
 Version Notes:
+
+v1.1
+- Integrated confirmed SIPS MUN 2026 conference metadata (updated dates format to "31 July 2026 – 1 August 2026" in description, data, and sections).
+- Integrated Altior Group as the official Conference Partner with "Powered by Altior Group" branding (logo + links in Hero, Footer, and About page).
+- Replaced placeholder About page copy with official vision and partner information.
+- Performed codebase cleanup: removed verification PNGs, duplicate logo assets, and temporary chrome profiles.
 
 v1.0
 - Initial implementation of the SIPS MUN 2026 marketing website built with React + Vite.
@@ -113,7 +119,6 @@ v1.0
 - Wired routes, components, pages, styles, and site data model (`src/data.js`).
 - Palette experiment applied (root color variables swapped) with Resources section override to preserve original palette.
 - Multiple successful production builds verified (`npm run build`).
-- Pending content: final conference name/theme, brochure PDF, official contact email/phone, and full About page copy.
 
 ---
 
@@ -121,7 +126,7 @@ v1.0
 
 - Add brochure download and registration flow
 - Expand committee pages with agendas and recommended experience
-- Replace placeholder About and Privacy Policy content with final copy
+- Replace placeholder Privacy Policy content with final copy
 - Add analytics and form submission handling for registrations
 
 ---

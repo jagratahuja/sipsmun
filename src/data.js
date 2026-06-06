@@ -3,7 +3,7 @@ export const SITE_STAGE = 'A'; // 'A' | 'B' | 'C'
 export const conference = {
   name: 'SIPS MUN 2026',
   theme: null,
-  dates: 'July 31 – August 1, 2026',
+  dates: '31 July 2026 – 1 August 2026',
   venue: 'Shah International School',
   instagram: 'https://instagram.com/sipsmun.2026_',
   instagramHandle: '@sipsmun.2026_',
@@ -91,6 +91,6 @@ export const secretariat = {
 export const timeline = [
   { label: 'Brochure Release',   date: 'Coming Soon',    status: 'upcoming', accent: '#6E1D19' },
   { label: 'Applications Open',  date: 'Coming Soon',    status: 'upcoming', accent: '#8B2420' },
-  { label: 'Conference Day 1',   date: 'July 31, 2026',  status: 'upcoming', accent: '#511E42' },
-  { label: 'Conference Day 2',   date: 'August 1, 2026', status: 'upcoming', accent: '#F4AD12' },
+  { label: 'Conference Day 1',   date: '31 July 2026',  status: 'upcoming', accent: '#511E42' },
+  { label: 'Conference Day 2',   date: '1 August 2026', status: 'upcoming', accent: '#F4AD12' },
 ];

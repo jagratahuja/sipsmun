@@ -41,10 +41,22 @@ export default function Hero() {
         </motion.p>
 
         <motion.div
+          className={styles.poweredBy}
+          initial={{ opacity: 0, y: 12 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6, delay: 0.35 }}
+        >
+          <span className={styles.poweredText}>Powered by</span>
+          <a href="https://altior.in" target="_blank" rel="noopener noreferrer" className={styles.poweredLink}>
+            <img src="/assets/altior.webp" className={styles.altiorLogo} alt="Altior Group" />
+          </a>
+        </motion.div>
+
+        <motion.div
           className={styles.ctas}
           initial={{ opacity: 0, y: 12 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.4 }}
+          transition={{ duration: 0.6, delay: 0.5 }}
         >
           <a href={cta.primary.href} className={styles.btnPrimary}>
             {cta.primary.label}

@@ -5,11 +5,12 @@
 ## 📅 Conference Information
 
 ### Core Details
-* **Conference Name:** `SIPS MUN 2026` *(Status: Pending Confirmation)*
+* **Conference Name:** `SIPS MUN 2026` *(Status: Confirmed)*
 * **Theme:** `To Be Announced` *(Status: Pending Confirmation)*
 * **Dates:** 31 July 2026 – 1 August 2026 *(Status: Confirmed)*
 * **Venue:** Shah International School *(Status: Confirmed)*
 * **Target Schools:** 30–40 Schools *(Status: Confirmed)*
+* **Conference Partner:** Altior Group *(Status: Confirmed)*
 
 ### Delegate Capacity *(Confirmed)*
 * **Maximum:** 400 Delegates
@@ -91,10 +92,11 @@
 * [x] Committee List
 * [x] Color Palette
 * [x] Instagram Handle
+* [x] Official Conference Name
+* [x] Conference Partner: Altior Group (Logo + Info)
 
 ### ⏳ Pending
 * [ ] Official Theme
-* [ ] Official Conference Name
 * [ ] Committee Agendas
 * [ ] Campus Photographs
 * [ ] Brochure PDF

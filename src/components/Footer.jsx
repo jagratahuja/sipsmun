@@ -31,6 +31,12 @@ export default function Footer() {
           >
             {conference.instagramHandle}
           </a>
+          <div className={styles.poweredBy}>
+            <span className={styles.poweredText}>Powered by</span>
+            <a href="https://altior.in" target="_blank" rel="noopener noreferrer" className={styles.poweredLink}>
+              <img className={styles.altiorLogo} src="/assets/altior.webp" alt="Altior Group" />
+            </a>
+          </div>
         </div>
         <nav className={styles.links}>
           <span className={styles.linksHeading}>Navigation</span>
@@ -43,7 +49,7 @@ export default function Footer() {
       </div>
       <div className={styles.bottom}>
         <div className={styles.bottomCenter}>
-          <span>Built with &hearts; by Jagrat Ahuja</span>
+          <span>Built with <span className={styles.heart}>&hearts;</span> by Jagrat Ahuja</span>
           <span>© 2026 SIPS MUN. All Rights Reserved.</span>
         </div>
         <span className={styles.version}>v1.0</span>
