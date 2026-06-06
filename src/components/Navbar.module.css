@@ -101,7 +101,27 @@
 .mLink:last-child { border-bottom: none; }
 .mLink:hover, .mActive { color: var(--gold); }
 @media (max-width: 768px) {
-  .inner { align-items: stretch; }
+  .nav { padding-top: 0; }
+  .inner {
+    min-height: 72px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 0 18px;
+  }
+  .logo { min-width: 0; }
+  .logoText {
+    font-size: 22px;
+    letter-spacing: 0.06em;
+    white-space: nowrap;
+  }
   .desktop { display: none; }
   .burger { display: flex; }
+  .mobile { padding: 8px 18px 20px; }
+}
+
+@media (max-width: 380px) {
+  .logoText { font-size: 19px; }
+  .logoMark { width: 28px; height: 28px; }
 }

@@ -88,3 +88,13 @@ img {
 ::-webkit-scrollbar-track { background: var(--charcoal-2); }
 ::-webkit-scrollbar-thumb { background: var(--charcoal-5); border-radius: 3px; }
 ::-webkit-scrollbar-thumb:hover { background: var(--crimson); }
+
+@media (max-width: 768px) {
+  main {
+    padding-top: 72px;
+  }
+
+  section {
+    scroll-margin-top: 96px;
+  }
+}

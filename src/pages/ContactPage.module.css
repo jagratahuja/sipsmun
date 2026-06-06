@@ -105,3 +105,37 @@
   transition: background var(--transition), transform var(--transition);
 }
 .igBtn:hover { background: rgba(244,173,18,0.08); transform: translateY(-1px); }
+
+@media (max-width: 640px) {
+  .page { padding-top: 32px; }
+  .hero { padding: 56px 18px 44px; }
+  .hero::before { display: none; }
+  .heading { font-size: clamp(46px, 15vw, 64px); }
+  .sub { font-size: 15px; }
+  .content {
+    padding: 44px 18px 64px;
+    gap: 32px;
+  }
+  .cards { grid-template-columns: 1fr; }
+  .card {
+    padding: 24px 20px;
+    gap: 14px;
+  }
+  .cardValue,
+  .cardAddress {
+    max-width: 100%;
+    white-space: normal;
+    overflow: visible;
+    text-overflow: clip;
+    overflow-wrap: anywhere;
+  }
+  .notice {
+    padding: 28px 20px;
+    border-radius: var(--radius-lg);
+  }
+  .igBtn {
+    width: 100%;
+    justify-content: center;
+    text-align: center;
+  }
+}

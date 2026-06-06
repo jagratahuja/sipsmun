@@ -19,4 +19,8 @@
   color: var(--text-secondary);
   max-width: 640px; margin: 0 auto;
 }
-@media (max-width: 640px) { .body { font-size: 16px; } }
+@media (max-width: 640px) {
+  .section { padding: 76px 18px; }
+  .heading { font-size: clamp(36px, 12vw, 52px); }
+  .body { font-size: 16px; }
+}

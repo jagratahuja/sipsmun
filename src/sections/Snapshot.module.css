@@ -31,8 +31,11 @@
   color: var(--text-secondary);
 }
 @media (max-width: 640px) {
+  .section { padding: 56px 18px; }
   .inner { grid-template-columns: repeat(2, 1fr); }
-  .stat { border-right: none; border-bottom: 1px solid var(--border); padding: 32px 16px; }
+  .stat { border-right: none; border-bottom: 1px solid var(--border); padding: 26px 12px; }
   .stat:nth-child(odd) { border-right: 1px solid var(--border); }
   .stat:nth-last-child(-n+2) { border-bottom: none; }
+  .val { font-size: clamp(44px, 16vw, 60px); }
+  .label { font-size: 11px; letter-spacing: 0.08em; text-align: center; }
 }

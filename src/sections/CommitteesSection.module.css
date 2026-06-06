@@ -92,3 +92,20 @@
   background: rgba(110,29,25,0.14);
 }
 .cta:hover { background: rgba(110,29,25,0.26); transform: translateY(-1px); }
+
+@media (max-width: 720px) {
+  .section { padding: 72px 18px; }
+  .header { margin-bottom: 36px; }
+  .row {
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+  }
+  .card {
+    width: 100%;
+    max-width: 360px;
+    min-height: auto;
+    padding: 24px 22px;
+  }
+  .cardTop { align-items: flex-start; }
+}

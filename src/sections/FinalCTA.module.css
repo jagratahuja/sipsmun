@@ -55,6 +55,10 @@
   transform: translateY(-2px);
 }
 @media (max-width: 480px) {
+  .section { padding: 84px 18px; }
+  .heading { font-size: clamp(36px, 12vw, 52px); }
+  .body { font-size: 16px; }
   .ctas { flex-direction: column; width: 100%; }
   .btnPrimary, .btnSecondary { width: 100%; justify-content: center; max-width: 320px; }
+  .orb { width: 340px; height: 340px; }
 }

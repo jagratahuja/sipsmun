@@ -56,3 +56,15 @@
   color: var(--text-secondary);
   line-height: 1.7;
 }
+
+@media (max-width: 640px) {
+  .page { padding-top: 32px; }
+  .hero { padding: 56px 18px 36px; }
+  .heading { font-size: clamp(46px, 15vw, 64px); }
+  .content { padding: 0 18px 64px; }
+  .card {
+    padding: 28px 22px;
+    border-radius: var(--radius-lg);
+  }
+  .card h2 { font-size: 30px; }
+}
