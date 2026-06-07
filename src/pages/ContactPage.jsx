@@ -1,16 +1,12 @@
 import { motion } from 'framer-motion';
-import { conference } from '../data';
+import { conference, conferenceContact, school } from '../data';
 import styles from './ContactPage.module.css';
-
-const schoolWebsite = 'https://shahinternationalschool.com/';
-const mapsUrl = 'https://maps.app.goo.gl/GoNZDtER55RnmSmg7';
-const schoolAddress = 'Shah International School, Kanshi Ram Shah Marg, Paschim Marg, Next to Kendriya Vidyalaya, Ambica Vihar, Paschim Vihar, Delhi 110087';
 
 const items = [
   {
     label: 'Address',
-    value: schoolAddress,
-    href: mapsUrl,
+    value: school.address,
+    href: school.mapsUrl,
     placeholder: false,
     address: true,
     icon: (
@@ -22,8 +18,9 @@ const items = [
   },
   {
     label: 'Email',
-    value: 'Coming Soon',
-    placeholder: true,
+    value: conferenceContact.email || 'Coming Soon',
+    href: conferenceContact.email ? `mailto:${conferenceContact.email}` : undefined,
+    placeholder: !conferenceContact.email,
     icon: (
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
         <rect x="2" y="4" width="20" height="16" rx="2"/>
@@ -33,8 +30,9 @@ const items = [
   },
   {
     label: 'Phone',
-    value: 'Coming Soon',
-    placeholder: true,
+    value: conferenceContact.phone || 'Coming Soon',
+    href: conferenceContact.phone ? `tel:${conferenceContact.phone}` : undefined,
+    placeholder: !conferenceContact.phone,
     icon: (
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
         <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.13 12.6a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.07 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
@@ -57,7 +55,7 @@ const items = [
   {
     label: 'School Website',
     value: 'Visit official website',
-    href: schoolWebsite,
+    href: school.website,
     placeholder: false,
     icon: (
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
@@ -69,7 +67,7 @@ const items = [
   {
     label: 'Directions',
     value: 'Open Google Maps',
-    href: mapsUrl,
+    href: school.mapsUrl,
     placeholder: false,
     icon: (
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
@@ -95,11 +93,30 @@ export default function ContactPage() {
         >
           <span className={styles.label}>Get in Touch</span>
           <h1 className={styles.heading}>Contact</h1>
-          <p className={styles.sub}>Have questions? Reach out and we'll get back to you.</p>
+          <p className={styles.sub}>
+            Reach the SIPS MUN 2026 team through the confirmed school,
+            directions, and social channels while official direct contacts are finalized.
+          </p>
         </motion.div>
       </div>
 
       <div className={styles.content}>
+        <motion.div
+          className={styles.context}
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, margin: '-30px' }}
+          transition={{ duration: 0.5 }}
+        >
+          <span className={styles.contextLabel}>Hosted by {school.name}</span>
+          <h2>Conference enquiries and visit information</h2>
+          <p>
+            Use the links below for location, school information, and official
+            SIPS MUN updates. Email and phone details will be published after
+            they are confirmed for the conference cycle.
+          </p>
+        </motion.div>
+
         <div className={styles.cards}>
           {normalItems.map((item, i) => (
             <motion.div
@@ -132,7 +149,6 @@ export default function ContactPage() {
           ))}
         </div>
 
-        {/* Centered row for School Website and Directions */}
         {footerPair.length > 0 && (
           <div className={styles.centerRow}>
             {footerPair.map((item, i) => (
@@ -174,9 +190,11 @@ export default function ContactPage() {
           viewport={{ once: true }}
           transition={{ duration: 0.5, delay: 0.3 }}
         >
+          <span className={styles.noticeLabel}>Fastest current update channel</span>
           <p>
-            Official contact details will be added before the brochure release.
-            For now, follow us on Instagram for the latest updates.
+            Official direct contact details are pending. For announcements,
+            brochure updates, and conference reminders, follow the SIPS MUN
+            Instagram account.
           </p>
           <a
             href={conference.instagram}

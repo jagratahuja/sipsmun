@@ -15,6 +15,55 @@ export const conference = {
   ],
 };
 
+export const school = {
+  name: 'Shah International School',
+  website: 'https://shahinternationalschool.com/',
+  address: 'Shah International School, Kanshi Ram Shah Marg, Paschim Marg, Next to Kendriya Vidyalaya, Ambica Vihar, Paschim Vihar, Delhi 110087',
+  mapsUrl: 'https://maps.app.goo.gl/GoNZDtER55RnmSmg7',
+};
+
+export const partner = {
+  name: 'Altior Group',
+  website: 'https://altior.in',
+  instagram: 'https://www.instagram.com/altiorgroup/',
+};
+
+export const conferenceContact = {
+  email: null,
+  phone: null,
+};
+
+export const privacyPolicy = [
+  {
+    title: 'Introduction',
+    body: 'This Privacy Policy explains how SIPS MUN 2026 may collect, use, and protect information shared by delegates, schools, parents, faculty coordinators, and website visitors. The conference is hosted by Shah International School and powered by Altior Group.',
+  },
+  {
+    title: 'Information Collection',
+    body: 'The website may collect information that users voluntarily submit through future registration, enquiry, or brochure-related forms. This may include names, school details, contact information, delegate preferences, committee choices, and messages sent to the organising team. At this stage, official registration and form collection details are pending.',
+  },
+  {
+    title: 'Information Usage',
+    body: 'Information may be used to manage conference communication, registrations, delegate coordination, school outreach, event logistics, updates, and support requests. Information should only be used for SIPS MUN 2026 and directly related conference administration.',
+  },
+  {
+    title: 'Third-Party Services',
+    body: 'The website may link to third-party services such as Instagram, Google Maps, the Shah International School website, Altior Group links, Vercel Analytics, and Vercel Speed Insights. These services may process data according to their own privacy policies.',
+  },
+  {
+    title: 'Data Security',
+    body: 'Reasonable care should be taken to protect submitted conference information from unauthorised access, misuse, or disclosure. Final operational details for data storage, form handling, and registration management are still to be confirmed.',
+  },
+  {
+    title: 'Contact Information',
+    body: 'For privacy-related questions, visitors should use the official SIPS MUN contact details once published. Until then, conference updates are available through the official Instagram account and school channels.',
+  },
+  {
+    title: 'Policy Updates',
+    body: 'This policy may be updated as the brochure, registration process, contact information, and operational systems are finalised. The latest version will remain available on this page.',
+  },
+];
+
 export const committees = [
   {
     id: 'unga',
