@@ -6,7 +6,7 @@
 .hero {
   max-width: 960px;
   margin: 0 auto;
-  padding: 96px 24px 48px;
+  padding: 96px 24px 52px;
   text-align: center;
 }
 
@@ -14,7 +14,7 @@
   display: block;
   margin-bottom: 12px;
   font-size: 12px;
-  font-weight: 600;
+  font-weight: 700;
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--crimson);
@@ -27,44 +27,130 @@
 }
 
 .sub {
-  margin-top: 12px;
-  font-size: 16px;
+  max-width: 680px;
+  margin: 14px auto 0;
+  font-size: 17px;
   color: var(--text-secondary);
+  line-height: 1.65;
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 24px;
+}
+
+.meta span {
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 8px 13px;
+  color: var(--ivory-dim);
+  font-size: 13px;
+  background: rgba(26, 26, 26, 0.8);
 }
 
 .content {
-  max-width: 960px;
+  max-width: 1080px;
   margin: 0 auto;
   padding: 0 24px 96px;
 }
 
+.notice,
 .card {
   border: 1px solid var(--border);
-  border-radius: var(--radius-xl);
-  background: linear-gradient(180deg, rgba(26,26,26,0.96), rgba(18,18,18,0.96));
-  padding: 36px;
+  border-radius: var(--radius-lg);
+  background: linear-gradient(180deg, rgba(26, 26, 26, 0.96), rgba(18, 18, 18, 0.96));
+}
+
+.notice {
+  padding: 34px;
+  margin-bottom: 20px;
+}
+
+.notice h2,
+.card h2 {
+  font-family: var(--font-heading);
+  color: var(--ivory);
+}
+
+.notice h2 {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.notice p,
+.card p {
+  color: var(--text-secondary);
+  line-height: 1.75;
+}
+
+.policyGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.card {
+  padding: 30px;
+}
+
+.number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  margin-bottom: 18px;
+  background: rgba(244, 173, 18, 0.08);
+  color: var(--gold);
+  border: 1px solid var(--border-gold);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
 }
 
 .card h2 {
-  font-family: var(--font-heading);
   font-size: 34px;
-  color: var(--ivory);
-  margin-bottom: 12px;
+  margin-bottom: 10px;
 }
 
-.card p {
-  color: var(--text-secondary);
-  line-height: 1.7;
+@media (max-width: 760px) {
+  .policyGrid {
+    grid-template-columns: 1fr;
+  }
 }
 
 @media (max-width: 640px) {
-  .page { padding-top: 32px; }
-  .hero { padding: 56px 18px 36px; }
-  .heading { font-size: clamp(46px, 15vw, 64px); }
-  .content { padding: 0 18px 64px; }
-  .card {
-    padding: 28px 22px;
-    border-radius: var(--radius-lg);
+  .page {
+    padding-top: 32px;
   }
-  .card h2 { font-size: 30px; }
+
+  .hero {
+    padding: 56px 18px 36px;
+  }
+
+  .heading {
+    font-size: clamp(46px, 15vw, 64px);
+  }
+
+  .sub {
+    font-size: 15px;
+  }
+
+  .content {
+    padding: 0 18px 64px;
+  }
+
+  .notice,
+  .card {
+    padding: 26px 22px;
+  }
+
+  .notice h2,
+  .card h2 {
+    font-size: 30px;
+  }
 }

@@ -1,5 +1,19 @@
 import { motion } from 'framer-motion';
+import { conference, partner, school } from '../data';
 import styles from './AboutPage.module.css';
+
+const highlights = [
+  { value: '400+', label: 'Expected Delegates' },
+  { value: '30+', label: 'Schools To Be Invited' },
+  { value: '5', label: 'Committees' },
+  { value: '2', label: 'Conference Days' },
+];
+
+const principles = [
+  'Delegate preparation rooted in research, diplomacy, and respectful debate.',
+  'Committees designed for students across different levels of MUN experience.',
+  'A first-edition conference built with care, clarity, and school-led ownership.',
+];
 
 export default function AboutPage() {
   return (
@@ -10,56 +24,123 @@ export default function AboutPage() {
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.5 }}
       >
-        <span className={styles.label}>About the Conference</span>
-        <h1 className={styles.heading}>SIPS MUN 2026</h1>
-        <p className={styles.sub}>Shah International School Model United Nations</p>
+        <div className={styles.heroCopy}>
+          <span className={styles.label}>Hosted by {school.name}</span>
+          <h1 className={styles.heading}>{conference.name}</h1>
+          <p className={styles.sub}>
+            A two-day Model United Nations conference shaped for informed debate,
+            responsible leadership, and a confident first edition.
+          </p>
+          <div className={styles.meta}>
+            <span>{conference.dates}</span>
+            <span>{conference.venue}</span>
+          </div>
+        </div>
+
+        <div className={styles.logoPanel} aria-label={`${school.name} logo`}>
+          <img src="/assets/School Logo-Photoroom.png" alt={school.name} />
+        </div>
       </motion.section>
 
       <section className={styles.content}>
         <motion.div
-          className={styles.card}
+          className={styles.intro}
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '-40px' }}
-          transition={{ duration: 0.5, delay: 0.1 }}
+          transition={{ duration: 0.5 }}
         >
-          <h2>Our Vision</h2>
+          <span className={styles.kicker}>About the Conference</span>
+          <h2>Built for the first edition of SIPS MUN.</h2>
           <p>
-            SIPS MUN 2026 is the premier Model United Nations conference hosted by Shah International School.
-            Designed as a rigorous simulation of global diplomacy, the conference provides a two-day platform
-            bringing together young delegates to debate, collaborate, and formulate resolutions on today's most
-            pressing international issues.
+            SIPS MUN 2026 is the Model United Nations conference hosted by Shah
+            International School. The conference brings students into structured
+            committee simulations where they research global issues, represent
+            assigned positions, negotiate with peers, and develop resolutions
+            through formal debate.
+          </p>
+          <p>
+            As the first edition, the conference is focused on establishing a
+            strong foundation: clear delegate experience, credible committees,
+            organized communication, and an environment that reflects the
+            discipline expected from a school-led diplomatic platform.
           </p>
         </motion.div>
 
-        <motion.div
-          className={styles.card}
+        <div className={styles.statsGrid}>
+          {highlights.map((item, index) => (
+            <motion.div
+              className={styles.statCard}
+              key={item.label}
+              initial={{ opacity: 0, y: 18 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, margin: '-30px' }}
+              transition={{ duration: 0.45, delay: index * 0.06 }}
+            >
+              <strong>{item.value}</strong>
+              <span>{item.label}</span>
+            </motion.div>
+          ))}
+        </div>
+
+        <div className={styles.split}>
+          <motion.article
+            className={styles.card}
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: '-40px' }}
+            transition={{ duration: 0.5 }}
+          >
+            <h2>Conference Intent</h2>
+            <p>
+              The conference is intended to help delegates move beyond public
+              speaking alone. It asks them to read carefully, listen actively,
+              respond with evidence, and work toward negotiated outcomes in a
+              formal committee setting.
+            </p>
+          </motion.article>
+
+          <motion.article
+            className={styles.card}
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: '-40px' }}
+            transition={{ duration: 0.5, delay: 0.08 }}
+          >
+            <h2>What Guides It</h2>
+            <ul>
+              {principles.map((principle) => (
+                <li key={principle}>{principle}</li>
+              ))}
+            </ul>
+          </motion.article>
+        </div>
+
+        <motion.article
+          className={styles.partnerCard}
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '-40px' }}
-          transition={{ duration: 0.5, delay: 0.2 }}
+          transition={{ duration: 0.5 }}
         >
-          <h2>Conference Partner</h2>
-          <p>
-            We are proud to collaborate with our official Conference Partner, <strong>Altior Group</strong>. Altior Group provides vital support and expertise to help realize the vision of SIPS MUN 2026, training future leaders and delegates in public speaking, international relations, and diplomacy.
-          </p>
+          <div>
+            <span className={styles.kicker}>Powered by {partner.name}</span>
+            <h2>Conference Support</h2>
+            <p>
+              SIPS MUN 2026 is powered by Altior Group, supporting the
+              conference as a partner while Shah International School remains
+              the host and primary institutional identity of the event.
+            </p>
+          </div>
           <div className={styles.partnerLinks}>
-            <a href="https://altior.in" target="_blank" rel="noopener noreferrer" className={styles.partnerLink}>
-              Visit Website
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3" />
-              </svg>
+            <a href={partner.website} target="_blank" rel="noopener noreferrer">
+              Altior Website
             </a>
-            <a href="https://www.instagram.com/altiorgroup/" target="_blank" rel="noopener noreferrer" className={styles.partnerLink}>
-              Follow Altior Group
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
-                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
-                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
-              </svg>
+            <a href={partner.instagram} target="_blank" rel="noopener noreferrer">
+              Altior Instagram
             </a>
           </div>
-        </motion.div>
+        </motion.article>
       </section>
     </div>
   );
