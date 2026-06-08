@@ -3,6 +3,7 @@ import { Analytics } from '@vercel/analytics/react';
 import { SpeedInsights } from '@vercel/speed-insights/react';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
+import ScrollToTop from './components/ScrollToTop';
 import HomePage from './pages/HomePage';
 import CommitteesPage from './pages/CommitteesPage';
 import SecretariatPage from './pages/SecretariatPage';
@@ -13,6 +14,7 @@ import PrivacyPolicyPage from './pages/PrivacyPolicyPage';
 export default function App() {
   return (
     <BrowserRouter>
+      <ScrollToTop />
       <Navbar />
       <main>
         <Routes>

@@ -1,125 +1,357 @@
+/* ── Page shell ── */
 .page {
   padding-top: 68px;
   min-height: 100svh;
 }
 
+/* ── Hero ── */
 .hero {
-  max-width: 960px;
+  position: relative;
+  overflow: hidden;
+  border-bottom: 1px solid var(--border);
+}
+
+.heroInner {
+  max-width: 1120px;
   margin: 0 auto;
-  padding: 96px 24px 52px;
-  text-align: center;
+  padding: 88px 24px 64px;
+  position: relative;
+  z-index: 1;
+}
+
+.heroAccent {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at 60% 0%, rgba(110, 29, 25, 0.18), transparent 55%),
+    radial-gradient(ellipse at 10% 100%, rgba(192, 57, 43, 0.06), transparent 50%);
+  pointer-events: none;
 }
 
 .label {
-  display: block;
-  margin-bottom: 12px;
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 0.14em;
+  display: inline-block;
+  margin-bottom: 14px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.18em;
   text-transform: uppercase;
   color: var(--crimson);
+  border: 1px solid rgba(110, 29, 25, 0.35);
+  background: rgba(110, 29, 25, 0.1);
+  border-radius: 999px;
+  padding: 5px 14px;
 }
 
 .heading {
   font-family: var(--font-heading);
-  font-size: clamp(56px, 8vw, 92px);
+  font-size: clamp(60px, 9vw, 112px);
+  line-height: 0.95;
   color: var(--ivory);
+  margin-bottom: 20px;
 }
 
 .sub {
-  max-width: 680px;
-  margin: 14px auto 0;
+  max-width: 620px;
   font-size: 17px;
   color: var(--text-secondary);
-  line-height: 1.65;
+  line-height: 1.7;
+  margin-bottom: 28px;
 }
 
 .meta {
   display: flex;
   flex-wrap: wrap;
-  justify-content: center;
   gap: 10px;
-  margin-top: 24px;
 }
 
 .meta span {
   border: 1px solid var(--border);
   border-radius: 999px;
-  padding: 8px 13px;
+  padding: 8px 14px;
   color: var(--ivory-dim);
-  font-size: 13px;
-  background: rgba(26, 26, 26, 0.8);
-}
-
-.content {
-  max-width: 1080px;
-  margin: 0 auto;
-  padding: 0 24px 96px;
-}
-
-.notice,
-.card {
-  border: 1px solid var(--border);
-  border-radius: var(--radius-lg);
-  background: linear-gradient(180deg, rgba(26, 26, 26, 0.96), rgba(18, 18, 18, 0.96));
-}
-
-.notice {
-  padding: 34px;
-  margin-bottom: 20px;
-}
-
-.notice h2,
-.card h2 {
-  font-family: var(--font-heading);
-  color: var(--ivory);
-}
-
-.notice h2 {
-  font-size: 40px;
-  margin-bottom: 10px;
-}
-
-.notice p,
-.card p {
-  color: var(--text-secondary);
-  line-height: 1.75;
-}
-
-.policyGrid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 20px;
-}
-
-.card {
-  padding: 30px;
-}
-
-.number {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 38px;
-  height: 38px;
-  border-radius: 50%;
-  margin-bottom: 18px;
-  background: rgba(244, 173, 18, 0.08);
-  color: var(--gold);
-  border: 1px solid var(--border-gold);
   font-size: 12px;
+  font-weight: 600;
+  background: rgba(26, 26, 26, 0.85);
+  letter-spacing: 0.03em;
+}
+
+/* ── Notice banner ── */
+.noticeBanner {
+  border-bottom: 1px solid rgba(192, 57, 43, 0.15);
+  background: linear-gradient(90deg,
+    rgba(192, 57, 43, 0.06) 0%,
+    rgba(110, 29, 25, 0.04) 100%
+  );
+}
+
+.noticeBannerInner {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 16px 24px;
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.noticeIcon {
+  font-size: 18px;
+  flex-shrink: 0;
+  margin-top: 2px;
+  opacity: 0.75;
+}
+
+.noticeBannerInner p {
+  font-size: 13px;
+  color: var(--text-secondary);
+  line-height: 1.65;
+  margin: 0;
+}
+
+/* ── Two-column layout ── */
+.layout {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 56px 24px 96px;
+  display: grid;
+  grid-template-columns: 220px minmax(0, 1fr);
+  gap: 64px;
+  align-items: start;
+}
+
+/* ── TOC sidebar ── */
+.toc {
+  position: sticky;
+  top: 120px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.tocHeading {
+  display: block;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 12px;
+  padding-left: 4px;
+}
+
+.tocItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 9px 10px;
+  border-radius: var(--radius-md);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+  width: 100%;
+  transition: background var(--transition-fast), color var(--transition-fast);
+}
+
+.tocItem:hover {
+  background: rgba(254, 253, 252, 0.05);
+}
+
+.tocActive {
+  background: rgba(110, 29, 25, 0.15) !important;
+}
+
+.tocActive .tocNum {
+  color: var(--crimson) !important;
+}
+
+.tocActive .tocLabel {
+  color: var(--ivory) !important;
+}
+
+.tocNum {
+  font-size: 10px;
   font-weight: 800;
   letter-spacing: 0.08em;
+  color: var(--text-muted);
+  flex-shrink: 0;
+  margin-top: 2px;
+  transition: color var(--transition-fast);
 }
 
-.card h2 {
-  font-size: 34px;
-  margin-bottom: 10px;
+.tocLabel {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  line-height: 1.4;
+  transition: color var(--transition-fast);
 }
 
-@media (max-width: 760px) {
-  .policyGrid {
+.tocFooter {
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding-left: 4px;
+}
+
+.tocFooter span {
+  font-size: 11px;
+  color: var(--text-muted);
+  line-height: 1.4;
+}
+
+/* ── Document sections ── */
+.document {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.section {
+  padding: 40px 0;
+  border-bottom: 1px solid var(--border);
+  scroll-margin-top: 120px;
+}
+
+.section:first-child {
+  padding-top: 0;
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.sectionNum {
+  font-family: var(--font-heading);
+  font-size: 40px;
+  line-height: 1;
+  color: var(--crimson);
+  opacity: 0.6;
+  flex-shrink: 0;
+}
+
+.sectionTitle {
+  font-family: var(--font-heading);
+  font-size: clamp(28px, 4vw, 42px);
+  color: var(--ivory);
+  line-height: 1.1;
+}
+
+/* ── Rich body rendering ── */
+.sectionBody p {
+  color: var(--text-secondary);
+  font-size: 15px;
+  line-height: 1.8;
+  margin-bottom: 16px;
+}
+
+.sectionBody p:last-child {
+  margin-bottom: 0;
+}
+
+.sectionBody strong {
+  color: var(--ivory-dim);
+  font-weight: 700;
+}
+
+.list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 4px 0 16px;
+  padding: 0;
+}
+
+.list:last-child {
+  margin-bottom: 0;
+}
+
+.list li {
+  font-size: 15px;
+  color: var(--text-secondary);
+  line-height: 1.7;
+  padding-left: 20px;
+  position: relative;
+}
+
+.list li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.65em;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--crimson);
+  opacity: 0.7;
+}
+
+.list strong {
+  color: var(--ivory-dim);
+  font-weight: 700;
+}
+
+/* ── Document footer ── */
+.docFooter {
+  padding-top: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.docFooter p {
+  font-size: 13px;
+  color: var(--text-muted);
+  line-height: 1.65;
+}
+
+.docFooter strong {
+  color: var(--text-secondary);
+}
+
+.docFooter a {
+  color: var(--gold);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: opacity var(--transition-fast);
+}
+
+.docFooter a:hover {
+  opacity: 0.75;
+}
+
+/* ── Responsive ── */
+@media (max-width: 860px) {
+  .layout {
     grid-template-columns: 1fr;
+    gap: 0;
+    padding-top: 32px;
+  }
+
+  .toc {
+    position: static;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 4px;
+    padding: 20px 0 32px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 32px;
+  }
+
+  .tocHeading,
+  .tocFooter {
+    display: none;
+  }
+
+  .tocItem {
+    padding: 8px 10px;
   }
 }
 
@@ -128,29 +360,31 @@
     padding-top: 32px;
   }
 
-  .hero {
-    padding: 56px 18px 36px;
+  .heroInner {
+    padding: 56px 18px 48px;
   }
 
   .heading {
-    font-size: clamp(46px, 15vw, 64px);
+    font-size: clamp(52px, 16vw, 72px);
   }
 
   .sub {
     font-size: 15px;
   }
 
-  .content {
-    padding: 0 18px 64px;
+  .layout {
+    padding: 24px 18px 64px;
   }
 
-  .notice,
-  .card {
-    padding: 26px 22px;
+  .toc {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .notice h2,
-  .card h2 {
+  .sectionTitle {
+    font-size: 26px;
+  }
+
+  .sectionNum {
     font-size: 30px;
   }
 }

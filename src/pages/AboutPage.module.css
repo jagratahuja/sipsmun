@@ -66,7 +66,7 @@
   place-items: center;
   background:
     linear-gradient(180deg, rgba(26, 26, 26, 0.95), rgba(18, 18, 18, 0.95)),
-    radial-gradient(circle at 50% 0%, rgba(244, 173, 18, 0.12), transparent 55%);
+    radial-gradient(circle at 50% 0%, rgba(192, 57, 43, 0.12), transparent 55%);
   padding: 36px;
 }
 
@@ -89,8 +89,7 @@
 }
 
 .intro h2,
-.card h2,
-.partnerCard h2 {
+.card h2 {
   font-family: var(--font-heading);
   font-size: clamp(34px, 5vw, 52px);
   color: var(--ivory);
@@ -98,16 +97,14 @@
 }
 
 .intro p,
-.card p,
-.partnerCard p {
+.card p {
   color: var(--text-secondary);
   line-height: 1.75;
   margin-bottom: 14px;
 }
 
 .intro p:last-child,
-.card p:last-child,
-.partnerCard p:last-child {
+.card p:last-child {
   margin-bottom: 0;
 }
 
@@ -119,8 +116,7 @@
 }
 
 .statCard,
-.card,
-.partnerCard {
+.card {
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
   background: linear-gradient(180deg, rgba(26, 26, 26, 0.96), rgba(18, 18, 18, 0.96));
@@ -138,7 +134,10 @@
   font-family: var(--font-heading);
   font-size: 48px;
   line-height: 1;
-  color: var(--gold);
+  background: linear-gradient(135deg, #F4AD12 0%, #C0392B 55%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
 }
 
 .statCard span {
@@ -184,34 +183,128 @@
   background: var(--gold);
 }
 
-.partnerCard {
-  margin-top: 20px;
-  padding: 34px;
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  align-items: end;
-  gap: 24px;
+/* ── Prominent Partner Banner ── */
+.partnerBanner {
+  margin: 40px 0;
+  border-radius: var(--radius-xl);
+  border: 1px solid rgba(192, 57, 43, 0.25);
+  background:
+    linear-gradient(135deg,
+      rgba(110, 29, 25, 0.22) 0%,
+      rgba(74, 15, 12, 0.18) 40%,
+      rgba(192, 57, 43, 0.07) 100%),
+    linear-gradient(180deg, rgba(26, 26, 26, 0.97), rgba(18, 18, 18, 0.97));
+  box-shadow:
+    0 0 0 1px rgba(192, 57, 43, 0.1),
+    0 8px 48px rgba(110, 29, 25, 0.22),
+    inset 0 1px 0 rgba(192, 57, 43, 0.08);
+  overflow: hidden;
+  position: relative;
+}
+
+.partnerBanner::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 80% 50%, rgba(192, 57, 43, 0.06), transparent 60%);
+  pointer-events: none;
+}
+
+.partnerBannerInner {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  padding: 40px 48px;
+}
+
+.partnerBadge {
+  position: absolute;
+  top: 18px;
+  right: 20px;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gold);
+  background: rgba(192, 57, 43, 0.1);
+  border: 1px solid rgba(192, 57, 43, 0.25);
+  border-radius: 999px;
+  padding: 5px 12px;
+}
+
+.partnerLogoWrap {
+  flex-shrink: 0;
+  width: 140px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 12px 16px;
+}
+
+.partnerLogo {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: brightness(1.1);
+}
+
+.partnerDesc {
+  flex: 1;
+  color: var(--text-secondary);
+  line-height: 1.7;
+  font-size: 15px;
+  margin: 0;
+}
+
+.partnerDesc strong {
+  color: var(--gold);
+  font-weight: 700;
 }
 
 .partnerLinks {
+  flex-shrink: 0;
   display: flex;
-  flex-wrap: wrap;
-  justify-content: flex-end;
-  gap: 12px;
+  flex-direction: column;
+  gap: 10px;
 }
 
-.partnerLinks a {
-  border: 1px solid var(--border-gold);
+.partnerLinkPrimary,
+.partnerLinkSecondary {
+  display: inline-block;
   border-radius: var(--radius-md);
-  color: var(--gold);
-  font-size: 14px;
-  font-weight: 600;
-  padding: 10px 16px;
-  transition: background var(--transition-fast), transform var(--transition-fast);
+  font-size: 13px;
+  font-weight: 700;
+  padding: 10px 20px;
+  text-align: center;
+  transition: background var(--transition-fast), transform var(--transition-fast), box-shadow var(--transition-fast);
+  white-space: nowrap;
 }
 
-.partnerLinks a:hover {
-  background: rgba(244, 173, 18, 0.08);
+.partnerLinkPrimary {
+  background: var(--gold);
+  color: var(--charcoal);
+  border: 1px solid transparent;
+}
+
+.partnerLinkPrimary:hover {
+  background: var(--gold-light);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 16px rgba(192, 57, 43, 0.3);
+}
+
+.partnerLinkSecondary {
+  background: transparent;
+  color: var(--gold);
+  border: 1px solid rgba(192, 57, 43, 0.3);
+}
+
+.partnerLinkSecondary:hover {
+  background: rgba(192, 57, 43, 0.08);
   transform: translateY(-1px);
 }
 
@@ -229,13 +322,30 @@
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .split,
-  .partnerCard {
+  .split {
     grid-template-columns: 1fr;
   }
 
+  .partnerBannerInner {
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 32px 28px;
+  }
+
+  .partnerBadge {
+    top: 14px;
+    right: 14px;
+  }
+
   .partnerLinks {
-    justify-content: flex-start;
+    flex-direction: row;
+    flex-wrap: wrap;
+    width: 100%;
+  }
+
+  .partnerLinkPrimary,
+  .partnerLinkSecondary {
+    flex: 1;
   }
 }
 
@@ -265,13 +375,23 @@
     margin: 34px 0;
   }
 
-  .card,
-  .partnerCard {
+  .card {
     padding: 28px 22px;
   }
 
-  .partnerLinks a {
+  .partnerBannerInner {
+    padding: 28px 20px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .partnerLogoWrap {
+    width: 110px;
+    height: 64px;
+  }
+
+  .partnerLinkPrimary,
+  .partnerLinkSecondary {
     width: 100%;
-    text-align: center;
   }
 }

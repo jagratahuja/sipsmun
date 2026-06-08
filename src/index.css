@@ -1,8 +1,8 @@
 :root {
-  --crimson: #F4AD12;
-  --crimson-light: #F9C84A;
-  --gold: #6E1D19;
-  --gold-light: #8B2420;
+  --crimson: #6E1D19;
+  --crimson-light: #8B2420;
+  --gold: #C0392B;
+  --gold-light: #D45A50;
   --ivory: #FEFDFC;
   --ivory-dim: #E8E6E3;
   --burgundy: #4A0F0C;
@@ -16,7 +16,7 @@
   --text-secondary: rgba(254, 253, 252, 0.7);
   --text-muted: rgba(254, 253, 252, 0.45);
   --border: rgba(254, 253, 252, 0.08);
-  --border-gold: rgba(110, 29, 25, 0.25);
+  --border-gold: rgba(192, 57, 43, 0.3);
   --font-heading: 'Bebas Neue', sans-serif;
   --font-body: 'Inter', sans-serif;
   --radius-sm: 6px;

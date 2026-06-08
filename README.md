@@ -1,146 +1,170 @@
 # SIPS MUN Website
 
-A marketing website for SIPS MUN 2026 built with React and Vite.
+The official marketing website for SIPS MUN 2026 — a two-day Model United Nations conference hosted by Shah International School and powered by Altior Group.
 
 ---
 
 ## 🌐 Live Demo
 
-Website: https://sipsmun.vercel.app/
+Website: https://sipsmun.in
 
 ---
 
-## 💡 Problem / Idea
+## 💡 Overview
 
-Create a modern, premium marketing site for SIPS MUN 2026 that presents conference information clearly, supports brochure distribution and registrations, and acts as a high-quality first impression for delegates and partner schools.
+A modern, premium conference website built to present SIPS MUN 2026 to prospective delegates, schools, and parents. The site acts as the primary digital presence for the conference, supporting brochure distribution, Instagram-led outreach, and delegate registration (when open).
 
 ---
 
 ## ✨ Features
 
-- Responsive hero with clear CTAs (Explore, Download Brochure, Apply)
-- Animated conference snapshot counters (delegates, schools, committees, days)
-- Committees overview and dedicated committees page with category chips
-- Secretariat page with role-based emphasis for SG/DG and team grouping
-- Contact page with Google Maps link, school address, and resource links
+- Full-screen hero with stage-aware CTAs (Explore / Download Brochure / Apply Now)
+- Animated glassmorphic snapshot bar with live conference stats
+- Committees overview and dedicated committees page with category chips and bilingual badge
+- Vertically centred alternating timeline with conference milestones
+- Secretariat page with role-based colour families, SG/DG emphasis, and phone placeholders
+- Contact page — Instagram (featured), Email, Phone, and full school address with directions
+- About page with prominent Altior Group partner banner
+- Full Privacy Policy with sticky table-of-contents sidebar and section-aware active tracking
+- SPA scroll-reset on route change, mobile menu auto-dismiss on resize
+- Fully responsive across desktop, tablet, and mobile
 
 ---
 
 ## ⚙️ How It Works
 
-Example workflow:
-
-1. Visitor lands on the hero and can follow a primary CTA
-2. Snapshot and timeline present conference milestones and stats
-3. Committees and Secretariat pages provide details and contact points
-4. Resources and brochure links allow downloads or registrations
-5. Content is static and served as a single-page React app built with Vite
+1. Visitor lands on the Hero and follows a primary CTA (stage-dependent)
+2. Snapshot stats and Timeline present conference scale and milestones
+3. Committees and Secretariat pages provide detailed structure and team information
+4. Resources section surfaces brochure and registration links (stage-gated)
+5. Contact page provides all official contact channels and school location
+6. All content is sourced from a central `src/data.js` data model — no backend required
 
 ---
 
 ## 🛠 Tech Stack
 
-Frontend:
-- React
-- Vite
-- JSX + CSS Modules
-
-Backend (if applicable):
-- None (static site)
-
-Storage:
-- Static assets in `public/`
-
-Deployment:
-- Vercel
+| Layer | Technology |
+|-------|-----------|
+| Framework | React 18 + Vite |
+| Styling | CSS Modules + CSS custom properties |
+| Animation | Framer Motion |
+| Routing | React Router v6 |
+| Deployment | Vercel |
+| Analytics | Vercel Analytics + Speed Insights |
 
 ---
 
 ## 📂 Project Structure
 
 ```
-project-name
-│
-├ src
-│ ├ components
-│ ├ pages
-│ ├ sections
-│ └ main.jsx
-│
-├ public
-│ └ assets
-├ documentation
-│ └ VERSION-1.md
-├ package.json
-└ README.md
+sipsmun/
+├── src/
+│   ├── components/        # Navbar, Footer, ScrollToTop
+│   ├── pages/             # Full subpages (About, Committees, Secretariat, Contact, Privacy Policy)
+│   ├── sections/          # Homepage sections (Hero, Snapshot, Overview, Committees, Timeline, Secretariat, Resources, FinalCTA)
+│   ├── data.js            # Central data model (conference, secretariat, committees, timeline, privacy policy)
+│   └── index.css          # Global design tokens and base styles
+├── public/
+│   └── assets/            # School logo, Altior logo, favicons
+├── documentation/         # Project documentation and changelog
+├── package.json
+└── README.md
 ```
 
 ---
 
-## 🚀 Installation (Run Locally)
+## 🚀 Getting Started
 
-```
+```bash
 git clone https://github.com/jagratahuja/sipsmun
 cd sipsmun
-
 npm install
-
 npm run dev
 ```
 
----
-
-## 🧠 Skills Demonstrated
-
-This project demonstrates:
-
-- Single-page React app structure and routing
-- Component-driven design with CSS Modules
-- Static site deployment workflows (Vite → Vercel)
-- Responsive layout and design system (color tokens, typography)
+Production build:
+```bash
+npm run build
+```
 
 ---
 
-## 🔢 Version
+## 🎨 Design System
 
-Current Version: v1.1
+| Token | Value | Usage |
+|-------|-------|-------|
+| `--crimson` | `#6E1D19` | Structural accents, labels, borders |
+| `--gold` | `#C0392B` | Primary highlights, active states, CTAs |
+| `--ivory` | `#FEFDFC` | Primary text |
+| `--burgundy` | `#4A0F0C` | Deep background accents |
+| `--charcoal` | `#121212` | Page background |
+| Heading font | Bebas Neue | All display headings |
+| Body font | Inter | All body copy |
 
-Version Notes:
-
-v1.1
-- Integrated confirmed SIPS MUN 2026 conference metadata (updated dates format to "31 July 2026 – 1 August 2026" in description, data, and sections).
-- Integrated Altior Group as the official Conference Partner with "Powered by Altior Group" branding (logo + links in Hero, Footer, and About page).
-- Replaced placeholder About page copy with official vision and partner information.
-- Performed codebase cleanup: removed verification PNGs, duplicate logo assets, and temporary chrome profiles.
-
-v1.0
-- Initial implementation of the SIPS MUN 2026 marketing website built with React + Vite.
-- Full site structure: Home, Committees, Secretariat, Contact, plus placeholder About and Privacy pages.
-- Wired routes, components, pages, styles, and site data model (`src/data.js`).
-- Palette experiment applied (root color variables swapped) with Resources section override to preserve original palette.
-- Multiple successful production builds verified (`npm run build`).
+> Stat number gradient: `#F4AD12 → #C0392B` (gold to crimson)
 
 ---
 
-## 🔮 Future Improvements
+## 🔢 Version History
 
-- Add brochure download and registration flow
-- Expand committee pages with agendas and recommended experience
-- Replace placeholder Privacy Policy content with final copy
-- Add analytics and form submission handling for registrations
+### v1.0.0-stable — 8 June 2026
+
+**Initial stable release.**
+
+#### Site Structure
+- Full site: Home, Committees, Secretariat, Contact, About, Privacy Policy
+- React Router v6 with `ScrollToTop` SPA scroll-reset on route transitions
+- Central `src/data.js` data model for all conference, secretariat, committee, timeline, and privacy policy content
+
+#### Homepage
+- Full-screen hero with stage-aware CTA logic (Stage A / B / C)
+- Floating glassmorphic Snapshot stats bar overlapping the Hero
+- Vertically-centred alternating Timeline layout
+- Committees section — flat wrapping flex grid, "Agendas & Themes: To be announced" subtitle
+- Secretariat section — top-two leader emphasis layout
+
+#### Subpages
+- **Committees:** Flat wrapping grid; committee agendas consolidated to page-level subtitle
+- **Secretariat:** Role-based colour families (SG/DSG = vivid crimson, DG/DDG = dark crimson); card max-width constrained to 280px; phone number placeholder
+- **Contact:** Instagram featured with gold-border glow and FEATURED badge; card order: Instagram → Email → Phone → Address; hero text updated to "Hosted by Shah International School"
+- **About:** Two-column hero (copy + school logo panel); prominent Altior Group partner banner with logo, description, and CTA links; stats grid
+- **Privacy Policy:** Complete rework — sticky TOC sidebar, 9 official sections, section-aware active tracking via IntersectionObserver, rich text rendering (bold + bullets), effective date and last updated metadata
+
+#### Branding & Palette
+- Primary highlight colour: `--gold` changed from amber `#F4AD12` to vivid crimson `#C0392B`
+- Stat number gradient: `#F4AD12 → #C0392B` at 55% stop for visual balance
+- All hardcoded gold rgba values updated across all CSS modules
+- Secretariat homepage avatar colours synced with subpage role styles
+
+#### UX Polish
+- Mobile menu auto-dismisses on window resize to desktop width
+- Footer elements centred on mobile
+- `ScrollToTop` component resets scroll position on every route change
+
+---
+
+## 🔮 Upcoming (v1.1+)
+
+- Official email and phone number (currently "Coming Soon")
+- Committee agendas and official theme once confirmed
+- Brochure PDF download and registration flow
+- Secretariat photographs
+- Final legal review of Privacy Policy before delegate registration opens
 
 ---
 
 ## 📄 License
 
-This project is licensed under the MIT License.
+MIT License
 
 ---
 
-## 👨/👩‍💻 Author
+## 👨‍💻 Authors
 
-Jagrat Ahuja
-
-GitHub: https://github.com/jagratahuja
+**Jagrat Ahuja** — Lead Developer  
+GitHub: https://github.com/jagratahuja  
 Portfolio: https://jagratahuja.vercel.app
 
+**Tathagat Singh** — Co-Developer  
+Secretary General, SIPS MUN 2026

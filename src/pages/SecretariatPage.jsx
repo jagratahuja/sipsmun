@@ -3,16 +3,16 @@ import { secretariat } from '../data';
 import styles from './SecretariatPage.module.css';
 
 const roleStyles = {
-  'Secretary General': { bg: 'linear-gradient(135deg, #6E1D19 0%, #8B2420 100%)', border: '#9A342F' },
-  'Deputy Secretary General': { bg: 'linear-gradient(135deg, #6E1D19 0%, #8B2420 100%)', border: '#9A342F' },
-  // Director General family -> gold
-  'Director General': { bg: 'linear-gradient(135deg, #F4AD12 0%, #D98A3C 100%)', border: '#D98A3C' },
-  'Deputy Director General': { bg: 'linear-gradient(135deg, #F4AD12 0%, #D98A3C 100%)', border: '#D98A3C' },
+  'Secretary General': { bg: 'linear-gradient(135deg, #C0392B 0%, #D45A50 100%)', border: '#D45A50' },
+  'Deputy Secretary General': { bg: 'linear-gradient(135deg, #C0392B 0%, #D45A50 100%)', border: '#D45A50' },
+  // Director General family -> crimson
+  'Director General': { bg: 'linear-gradient(135deg, #6E1D19 0%, #8B2420 100%)', border: '#9A342F' },
+  'Deputy Director General': { bg: 'linear-gradient(135deg, #6E1D19 0%, #8B2420 100%)', border: '#9A342F' },
   'Chief of Staff': { bg: 'linear-gradient(135deg, #511E42 0%, #6A3157 100%)', border: '#8B4E76' },
   'Head of Executive Board Affairs': { bg: 'linear-gradient(135deg, #7B2D28 0%, #A84B42 100%)', border: '#C56B61' },
   'USG of EB Affairs': { bg: 'linear-gradient(135deg, #7B2D28 0%, #A84B42 100%)', border: '#C56B61' },
-  'Head of Delegate Affairs': { bg: 'linear-gradient(135deg, #8A4A13 0%, #B86C24 100%)', border: '#D98A3C' },
-  'USG of Delegate Affairs': { bg: 'linear-gradient(135deg, #8A4A13 0%, #B86C24 100%)', border: '#D98A3C' },
+  'Head of Delegate Affairs': { bg: 'linear-gradient(135deg, #8A4A13 0%, #B86C24 100%)', border: '#B86C24' },
+  'USG of Delegate Affairs': { bg: 'linear-gradient(135deg, #8A4A13 0%, #B86C24 100%)', border: '#B86C24' },
   'Head of Logistics': { bg: 'linear-gradient(135deg, #5B3F18 0%, #8B6126 100%)', border: '#B28A45' },
   'USG of Logistics': { bg: 'linear-gradient(135deg, #5B3F18 0%, #8B6126 100%)', border: '#B28A45' },
   'Head of Social Media': { bg: 'linear-gradient(135deg, #234A58 0%, #3A6E80 100%)', border: '#5F98AA' },

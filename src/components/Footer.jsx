@@ -49,7 +49,7 @@ export default function Footer() {
       </div>
       <div className={styles.bottom}>
         <div className={styles.bottomCenter}>
-          <span>Built with <span className={styles.heart}>&hearts;</span> by Jagrat Ahuja</span>
+          <span>Built with <span className={styles.heart}>&hearts;</span> by Jagrat Ahuja and Tathagat Singh</span>
           <span>© 2026 SIPS MUN. All Rights Reserved.</span>
         </div>
         <span className={styles.version}>v1.0</span>

@@ -128,10 +128,10 @@
 
 ## 📝 Footer & Administration
 
-### Footer Metadata *(Temporary Status)*
-> **v2.0**  
-> Built with ♥ by Jagrat Ahuja  
-> © 2026 All rights reserved.
+### Footer Metadata
+> **v1.0**  
+> Built with ♥ by Jagrat Ahuja and Tathagat Singh  
+> © 2026 SIPS MUN. All Rights Reserved.
 
 ### Project Governance
 * **Approval Authority:** Rishi *(Status: Confirmed)*

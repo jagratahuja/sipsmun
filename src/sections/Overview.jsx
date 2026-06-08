@@ -31,10 +31,10 @@ export default function Overview() {
           viewport={{ once: true, margin: '-60px' }}
           transition={{ duration: 0.6, delay: 0.2 }}
         >
-          SIPS MUN 2026 is Shah International School's flagship Model United Nations
-          conference — a two-day platform bringing together 400 delegates from 30+
-          schools to debate, collaborate, and craft resolutions on the world's most
-          pressing issues.
+          Hosted by Shah International School, SIPS MUN 2026 is a two-day Model United Nations
+          conference designed to foster critical thinking, meaningful dialogue, and informed debate.
+          Bringing together delegates from across institutions, the conference aims to create an
+          environment where ideas are challenged, perspectives are broadened, and future leaders are shaped.
         </motion.p>
       </div>
     </section>

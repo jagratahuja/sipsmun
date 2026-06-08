@@ -67,6 +67,50 @@ export default function AboutPage() {
           </p>
         </motion.div>
 
+        {/* Prominent partner banner — directly after the intro */}
+        <motion.article
+          className={styles.partnerBanner}
+          initial={{ opacity: 0, y: 24 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, margin: '-40px' }}
+          transition={{ duration: 0.55 }}
+        >
+          <div className={styles.partnerBannerInner}>
+            <div className={styles.partnerLogoWrap}>
+              <img
+                src="/assets/altior.webp"
+                alt="Altior Group"
+                className={styles.partnerLogo}
+              />
+            </div>
+            <p className={styles.partnerDesc}>
+              SIPS MUN 2026 is powered by{' '}
+              <strong>Altior Group</strong>, supporting the conference through
+              strategic guidance, outreach, and operational expertise, while
+              Shah International School proudly serves as the host institution
+              and primary identity of the event.
+            </p>
+            <div className={styles.partnerLinks}>
+              <a
+                href={partner.website}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={styles.partnerLinkPrimary}
+              >
+                Visit Altior
+              </a>
+              <a
+                href={partner.instagram}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={styles.partnerLinkSecondary}
+              >
+                Altior on Instagram
+              </a>
+            </div>
+          </div>
+        </motion.article>
+
         <div className={styles.statsGrid}>
           {highlights.map((item, index) => (
             <motion.div
@@ -115,32 +159,6 @@ export default function AboutPage() {
             </ul>
           </motion.article>
         </div>
-
-        <motion.article
-          className={styles.partnerCard}
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: '-40px' }}
-          transition={{ duration: 0.5 }}
-        >
-          <div>
-            <span className={styles.kicker}>Powered by {partner.name}</span>
-            <h2>Conference Support</h2>
-            <p>
-              SIPS MUN 2026 is powered by Altior Group, supporting the
-              conference as a partner while Shah International School remains
-              the host and primary institutional identity of the event.
-            </p>
-          </div>
-          <div className={styles.partnerLinks}>
-            <a href={partner.website} target="_blank" rel="noopener noreferrer">
-              Altior Website
-            </a>
-            <a href={partner.instagram} target="_blank" rel="noopener noreferrer">
-              Altior Instagram
-            </a>
-          </div>
-        </motion.article>
       </section>
     </div>
   );

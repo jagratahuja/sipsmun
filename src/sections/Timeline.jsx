@@ -28,9 +28,9 @@ export default function Timeline() {
               transition={{ duration: 0.5, delay: i * 0.1 }}
               style={{ '--accent': item.accent }}
             >
+              <span className={styles.dot} />
               <div className={styles.card}>
                 <div className={styles.cardTop}>
-                  <span className={styles.dot} />
                   <span className={styles.milDate}>{item.date}</span>
                 </div>
                 <div className={styles.content}>

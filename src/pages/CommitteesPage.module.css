@@ -27,14 +27,14 @@
 .content { max-width: 1080px; margin: 0 auto; padding: 64px 24px; }
 .grid {
   display: flex;
-  flex-direction: column;
-  gap: 20px;
-}
-.row {
-  display: flex;
+  flex-wrap: wrap;
   gap: 20px;
   justify-content: center;
-  flex-wrap: nowrap;
+  max-width: 1040px;
+  margin: 0 auto;
+}
+.row {
+  display: contents;
 }
 .card {
   background: var(--charcoal-2);
@@ -43,8 +43,9 @@
   padding: 32px;
   display: flex; flex-direction: column; gap: 16px;
   transition: border-color var(--transition), transform var(--transition);
-  width: min(100%, 320px);
-  min-height: 280px;
+  flex: 0 1 320px;
+  width: 100%;
+  min-height: 240px;
 }
 .card:hover { border-color: var(--border-gold); transform: translateY(-2px); }
 .cardHead { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }

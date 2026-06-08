@@ -1,32 +1,51 @@
 ## Still Pending
 
-* Final conference name, if it changes from the current working title.
-* Final theme.
-* Final privacy policy content.
-* Final legal/school review of the Privacy Policy page after registration and form workflows are confirmed.
-* Final footer revision once all official footer information is available.
-* Brochure PDF and registration assets when they are ready.
-* Official contact email and phone number.
-* Detailed About page content for [src/pages/AboutPage.jsx](../src/pages/AboutPage.jsx).
-* Final confirmation of whether SIPS MUN 2026 will collect data through embedded forms, external forms, or another registration system.
-* Final confirmation of which privacy/contact email should be listed once official direct contact details are available.
+* Final conference theme (currently `null` in `src/data.js`).
+* Official contact email and phone number (currently `null` in `src/data.js`).
+* Secretariat photographs (currently using initials-based avatars).
+* Brochure PDF and registration assets.
+* Campus/venue photographs.
+* Final legal/school review of the Privacy Policy before delegate registration opens.
+* Final confirmation of data collection workflow (forms, registration platform).
+* Committee agendas (all currently `null` in `src/data.js`).
+* Detailed biography copy for SG, DG, DSG, DDG (placeholder phone numbers currently shown).
+* Third-party company reference for MUN partnership — Altior Group is confirmed but final logo approval pending.
 
-* Third-party company reference for MUN partnership (to be added).
+---
 
 ## Now Resolved
 
+* Swapped CSS variables in `index.css` corrected so `--crimson` and `--gold` hex codes match literal colors.
+* SPA page scroll reset on page transition (integrated `ScrollToTop` router component).
+* Mobile menu escape state lock on window resize dismissed.
+* Centered footer layout and elements on mobile devices.
+* Homepage Overview paragraph updated to the official text.
+* Snapshot stats bar redesigned to be a premium glassmorphic overlay card.
+* Timeline redesigned to be vertically centered (middle indented) with alternating left/right milestones on desktop.
+* Secretariat page leadership cards constrained to 280px on desktop and colours swapped (SG/DSG to vivid crimson, DG/DDG to dark crimson).
+* Secretariat homepage section colours synced to match the subpage role palette.
+* Contact page hero texts updated, redundant copy sections removed, and cards reordered (Instagram first).
+* Instagram contact card highlighted with a crimson glow, warm gradient background, and a "FEATURED" badge.
+* Contact page mobile card layout gaps adjusted to a uniform 16px.
 * Google Maps URL for the Directions button.
 * Official school website URL.
 * Full school address.
-* Placeholder About page route at `/about`.
+* About page Altior Group partner section promoted to a prominent full-width banner with logo and CTA links.
+* Privacy Policy page completely reworked — 9 official sections, sticky TOC sidebar, section-aware highlighting, professional legal copy.
+* Primary highlight colour (`--gold`) changed from amber `#F4AD12` to vivid crimson `#C0392B` across the entire site.
+* Stat number gradient updated to gold → crimson (`#F4AD12 → #C0392B` at 55%) for visual balance.
+* Footer credits updated to: "Built with ♥ by Jagrat Ahuja and Tathagat Singh".
+* Version tagged as `v1.0.0-stable`.
+
+---
 
 ## Placeholders Found In Code
 
-* [src/pages/AboutPage.jsx](../src/pages/AboutPage.jsx): no generic placeholder page content remains, but final theme-specific copy is pending because the official theme is still unconfirmed.
-* [src/pages/PrivacyPolicyPage.jsx](../src/pages/PrivacyPolicyPage.jsx): working privacy policy copy is present, but final legal/school review is still pending.
-* [src/pages/ContactPage.jsx](../src/pages/ContactPage.jsx): `Email` and `Phone` are still `Coming Soon`.
-* [src/pages/CommitteesPage.jsx](../src/pages/CommitteesPage.jsx): committee agenda text is still `To be announced`.
-* [src/sections/CommitteesSection.jsx](../src/sections/CommitteesSection.jsx): committee agenda text is still `To be announced`.
-* [src/pages/SecretariatPage.jsx](../src/pages/SecretariatPage.jsx): leader phone numbers are still `coming soon`.
-* [src/sections/FinalCTA.jsx](../src/sections/FinalCTA.jsx): Stage A uses only the Instagram CTA; the secondary button is intentionally empty for now.
-* [src/data.js](../src/data.js): brochure release and applications-open timeline items are still `Coming Soon`.
+* `src/pages/ContactPage.jsx`: `Email` and `Phone` values are `null` → renders as "Coming Soon".
+* `src/pages/SecretariatPage.jsx`: Leader phone numbers display as "Phone number coming soon".
+* `src/sections/FinalCTA.jsx`: Stage A uses only the Instagram CTA; secondary button is intentionally empty.
+* `src/data.js`: Brochure release and applications-open timeline items show "Coming Soon".
+* `src/data.js`: `conference.theme` is `null` — theme will be added once officially confirmed.
+* `src/data.js`: All committee `agenda` fields are `null`.
+* `src/pages/AboutPage.jsx`: Theme-specific copy on the About page is pending theme confirmation.
+* `src/pages/PrivacyPolicyPage.jsx`: Final legal review still required before delegate registration opens.

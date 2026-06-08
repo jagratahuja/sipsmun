@@ -35,32 +35,49 @@ export const conferenceContact = {
 
 export const privacyPolicy = [
   {
-    title: 'Introduction',
-    body: 'This Privacy Policy explains how SIPS MUN 2026 may collect, use, and protect information shared by delegates, schools, parents, faculty coordinators, and website visitors. The conference is hosted by Shah International School and powered by Altior Group.',
+    id: 'introduction',
+    title: 'Introduction & Scope',
+    body: `This Privacy Policy sets out how SIPS MUN 2026, organised by Shah International School in association with Altior Group, collects, uses, stores, and protects information shared by delegates, schools, parents, guardians, faculty coordinators, and website visitors.\n\nBy accessing this website or participating in SIPS MUN 2026, you acknowledge that you have read and understood this policy. This policy applies to all information collected through this website and through any future registration, enquiry, or communication channels established for the conference.`,
   },
   {
-    title: 'Information Collection',
-    body: 'The website may collect information that users voluntarily submit through future registration, enquiry, or brochure-related forms. This may include names, school details, contact information, delegate preferences, committee choices, and messages sent to the organising team. At this stage, official registration and form collection details are pending.',
+    id: 'information-collected',
+    title: 'Information We Collect',
+    body: `We may collect the following categories of information:\n\n• **Personal Identification:** Full name, age, and school or institution affiliation.\n• **Contact Details:** Email address, phone number, and postal address of delegates, parents, or faculty coordinators.\n• **Conference Preferences:** Committee choices, delegate experience level, dietary or accessibility requirements, and participation type.\n• **Institutional Information:** School name, grade level, faculty coordinator details, and number of delegates being registered.\n• **Technical Data:** Device type, browser type, IP address, pages visited, and time spent on the website. This data is collected automatically via analytics tools and does not personally identify you.\n\nAt this stage, formal registration and data collection workflows are pending finalisation. This policy will be updated once those systems are confirmed.`,
   },
   {
-    title: 'Information Usage',
-    body: 'Information may be used to manage conference communication, registrations, delegate coordination, school outreach, event logistics, updates, and support requests. Information should only be used for SIPS MUN 2026 and directly related conference administration.',
+    id: 'information-usage',
+    title: 'How We Use Your Information',
+    body: `Information collected through SIPS MUN 2026 channels will be used strictly for the purposes listed below:\n\n• Processing delegate and school registrations.\n• Communicating conference updates, committee assignments, and logistics.\n• Coordinating with faculty coordinators and school administration.\n• Ensuring delegate safety, accessibility, and a well-managed on-site experience.\n• Sending brochures, programme schedules, and official announcements.\n• Analysing website usage patterns to improve the digital experience.\n\nWe will not use your information for unsolicited marketing, commercial profiling, or any purpose unrelated to SIPS MUN 2026 conference operations.`,
   },
   {
-    title: 'Third-Party Services',
-    body: 'The website may link to third-party services such as Instagram, Google Maps, the Shah International School website, Altior Group links, Vercel Analytics, and Vercel Speed Insights. These services may process data according to their own privacy policies.',
+    id: 'data-sharing',
+    title: 'Data Sharing & Disclosure',
+    body: `SIPS MUN 2026 does not sell, rent, or trade personal information to third parties.\n\nInformation may be shared only in the following limited circumstances:\n\n• **Organising Team:** Core secretariat members and authorised faculty coordinators may access delegate information for conference management.\n• **Shah International School:** As the host institution, relevant administrative information may be shared with school management for logistical and safety purposes.\n• **Altior Group:** As the conference partner, Altior Group may access aggregated or anonymised data required to support conference operations. They are not authorised to use this data independently.\n• **Legal Requirements:** We may disclose information if required by law or to protect the rights, safety, or property of delegates, the school, or the organising team.`,
   },
   {
+    id: 'third-party',
+    title: 'Third-Party Services & Links',
+    body: `This website may use or link to the following third-party services. Each operates under its own privacy policy:\n\n• **Instagram** — for official SIPS MUN 2026 announcements and updates.\n• **Google Maps** — for venue directions and location information.\n• **Shah International School Website** — for institutional information.\n• **Altior Group Website & Instagram** — for conference partner information.\n• **Vercel Analytics & Speed Insights** — for anonymous website performance monitoring.\n\nWe encourage you to review the privacy policies of these services before engaging with them. SIPS MUN 2026 is not responsible for the content or practices of external websites.`,
+  },
+  {
+    id: 'minors',
+    title: 'Privacy of Minors',
+    body: `SIPS MUN 2026 is a school-level conference and may involve participants under the age of 18. We take the privacy of minors seriously.\n\n• Registration information for delegates under 18 should be submitted by or with the consent of a parent, guardian, or authorised faculty coordinator.\n• We will not knowingly collect personal information directly from minors without appropriate institutional or parental authorisation.\n• Schools registering delegates are responsible for ensuring that appropriate consent has been obtained from parents and guardians before submitting delegate information.\n\nIf you believe that a minor's information has been submitted without proper consent, please contact us immediately through official school channels.`,
+  },
+  {
+    id: 'data-security',
     title: 'Data Security',
-    body: 'Reasonable care should be taken to protect submitted conference information from unauthorised access, misuse, or disclosure. Final operational details for data storage, form handling, and registration management are still to be confirmed.',
+    body: `We take reasonable precautions to protect conference information from unauthorised access, disclosure, alteration, and destruction.\n\nHowever, no method of data transmission over the internet or method of electronic storage is completely secure. While we strive to use commercially acceptable means to protect your information, we cannot guarantee absolute security.\n\nFinal details regarding data storage infrastructure, form handling systems, and registration platform security will be confirmed and published here prior to the opening of delegate registration.`,
   },
   {
-    title: 'Contact Information',
-    body: 'For privacy-related questions, visitors should use the official SIPS MUN contact details once published. Until then, conference updates are available through the official Instagram account and school channels.',
+    id: 'your-rights',
+    title: 'Your Rights',
+    body: `Participants and their guardians have the right to:\n\n• **Access** — Request a copy of the personal information held about them in relation to SIPS MUN 2026.\n• **Correction** — Request corrections to any inaccurate or incomplete information.\n• **Withdrawal** — Withdraw consent or request deletion of data, subject to conference operational requirements.\n• **Enquiry** — Ask questions about how their data is being handled.\n\nTo exercise any of these rights, please contact the SIPS MUN 2026 organising team through official conference channels once contact details are published.`,
   },
   {
-    title: 'Policy Updates',
-    body: 'This policy may be updated as the brochure, registration process, contact information, and operational systems are finalised. The latest version will remain available on this page.',
+    id: 'policy-updates',
+    title: 'Updates to This Policy',
+    body: `This Privacy Policy is a working document and will be updated as the conference's operational systems, registration workflows, contact details, and data handling processes are finalised.\n\nMaterial changes to this policy will be announced through the official SIPS MUN 2026 Instagram account. The most current version of this policy will always be available on this page, with the effective date updated accordingly.\n\nContinued use of this website following any changes constitutes acceptance of the revised policy.`,
   },
 ];
 
@@ -141,5 +158,5 @@ export const timeline = [
   { label: 'Brochure Release',   date: 'Coming Soon',    status: 'upcoming', accent: '#6E1D19' },
   { label: 'Applications Open',  date: 'Coming Soon',    status: 'upcoming', accent: '#8B2420' },
   { label: 'Conference Day 1',   date: '31 July 2026',  status: 'upcoming', accent: '#511E42' },
-  { label: 'Conference Day 2',   date: '1 August 2026', status: 'upcoming', accent: '#F4AD12' },
+  { label: 'Conference Day 2',   date: '1 August 2026', status: 'upcoming', accent: '#C0392B' },
 ];
