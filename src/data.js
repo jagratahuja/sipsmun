@@ -3,7 +3,7 @@ export const SITE_STAGE = 'A'; // 'A' | 'B' | 'C'
 export const conference = {
   name: 'SIPS MUN 2026',
   theme: null,
-  dates: '31 July 2026 – 1 August 2026',
+  dates: '31 July – 1 August 2026',
   venue: 'Shah International School',
   instagram: 'https://instagram.com/sipsmun.2026_',
   instagramHandle: '@sipsmun.2026_',
