@@ -16,9 +16,9 @@ export default function CommitteesSection() {
         >
           <span className={styles.label}>Committees</span>
           <h2 className={styles.heading}>Five Chambers of Debate</h2>
-          <p className={styles.sub}>From environmental policy to international press — find your arena. Agendas to be announced.</p>
+          <p className={styles.sub}>From environmental policy to international press — find your arena.</p>
         </motion.div>
-
+ 
         <div className={styles.grid}>
           {committees.map((c, i) => (
             <motion.div
@@ -45,6 +45,7 @@ export default function CommitteesSection() {
                   </div>
                 )}
               </div>
+              {c.agenda && <p className={styles.agenda}>{c.agenda}</p>}
             </motion.div>
           ))}
         </div>

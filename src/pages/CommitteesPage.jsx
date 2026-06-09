@@ -16,8 +16,6 @@ export default function CommitteesPage() {
           <h1 className={styles.heading}>Committees</h1>
           <p className={styles.sub}>
             Five unique chambers, each debating a different dimension of global policy.
-            <br />
-            <strong>Agendas & Themes: To be announced</strong>
           </p>
         </motion.div>
       </div>
@@ -51,6 +49,13 @@ export default function CommitteesPage() {
                   {c.categories.map(cat => (
                     <span key={cat} className={styles.cat}>{cat}</span>
                   ))}
+                </div>
+              )}
+
+              {c.agenda && (
+                <div className={styles.agendaRow}>
+                  <span className={styles.agendaKey}>Agenda</span>
+                  <p className={styles.agendaVal}>{c.agenda}</p>
                 </div>
               )}
             </motion.article>

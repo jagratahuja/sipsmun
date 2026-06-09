@@ -89,7 +89,7 @@ export const committees = [
     classTag: null,
     audience: null,
     bilingual: false,
-    agenda: null,
+    agenda: 'Addressing the Weaponization of Artificial Intelligence, Cyber Capabilities, and Autonomous Systems in Modern Warfare',
   },
   {
     id: 'uncsw',
@@ -98,7 +98,7 @@ export const committees = [
     classTag: null,
     audience: null,
     bilingual: false,
-    agenda: null,
+    agenda: 'Deliberation on Strengthening International Mechanisms for the Protection, Rehabilitation, and Justice of Women Affected by Armed Conflicts and War Crimes',
   },
   {
     id: 'aippm',
@@ -107,7 +107,7 @@ export const committees = [
     classTag: null,
     audience: null,
     bilingual: true,
-    agenda: null,
+    agenda: "Review of the Government's Education Policies with Special Reference to the Implementation of NEP 2020, Educational Inequality, and the Commercialization of Education in India",
   },
   {
     id: 'unep',
@@ -116,7 +116,7 @@ export const committees = [
     classTag: null,
     audience: 'Class 6–8',
     bilingual: false,
-    agenda: null,
+    agenda: 'Addressing the Interconnected Challenges of Air Pollution, Ecosystem Degradation, and Public Health Through Ecosystem Restoration and Sustainable Green Solutions.',
   },
   {
     id: 'press',
@@ -125,8 +125,7 @@ export const committees = [
     classTag: null,
     audience: null,
     bilingual: false,
-    agenda: null,
-    categories: ['Journalism', 'Photography', 'Caricature'],
+    agenda: 'Perspectives in Focus - Photography, Journalism, Caricaturist',
   },
 ];
 
