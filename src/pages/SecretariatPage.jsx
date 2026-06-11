@@ -44,7 +44,6 @@ function Card({ initials, name, title, delay, large }) {
       <div className={styles.info}>
         <span className={styles.name}>{name}</span>
         <span className={styles.title}>{title}</span>
-        {isLeader && <span className={styles.phonePlaceholder}>Phone number coming soon</span>}
       </div>
     </motion.div>
   );

@@ -135,12 +135,10 @@ export default function Footer() {
             <span>Hosted by <a href={school.website} target="_blank" rel="noopener noreferrer" className={styles.inlineSchoolLink}>{school.name}</a></span>
           </div>
           <div className={styles.credits}>
-            <span>Built with <span className={styles.heart}>&hearts;</span> by Jagrat Ahuja & Tathagat Singh</span>
-            <span className={styles.versionBadge}>v1.0.3</span>
+            <span>SIPS MUN 2026 · {school.name}</span>
           </div>
         </div>
       </div>
     </footer>
   );
 }
-

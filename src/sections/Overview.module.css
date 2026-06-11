@@ -1,10 +1,20 @@
-.section { padding: 116px 24px; }
+.section { padding: 140px 24px; }
 .inner { max-width: 960px; margin: 0 auto; text-align: center; }
 .label {
-  display: block; margin-bottom: 20px;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
   font-size: 12px; font-weight: 600;
   letter-spacing: 0.16em; text-transform: uppercase;
   color: var(--crimson);
+}
+.label::before {
+  content: '';
+  width: 24px;
+  height: 1.5px;
+  background: currentColor;
+  flex-shrink: 0;
 }
 .heading {
   font-family: var(--font-heading);
@@ -18,9 +28,10 @@
   font-size: 18px; line-height: 1.7;
   color: var(--text-secondary);
   max-width: 640px; margin: 0 auto;
+  text-align: left;
 }
 @media (max-width: 640px) {
-  .section { padding: 76px 18px; }
+  .section { padding: 96px 18px; }
   .heading { font-size: clamp(36px, 12vw, 52px); }
   .body { font-size: 16px; }
 }

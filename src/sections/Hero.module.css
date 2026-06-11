@@ -14,6 +14,7 @@
   border-radius: 50%;
   background: radial-gradient(circle, rgba(110,29,25,0.35) 0%, transparent 70%);
   top: -100px; left: -150px;
+  animation: orbDrift1 20s ease-in-out infinite alternate;
 }
 .orb2 {
   position: absolute;
@@ -21,6 +22,7 @@
   border-radius: 50%;
   background: radial-gradient(circle, rgba(81,30,66,0.25) 0%, transparent 70%);
   bottom: -100px; right: -100px;
+  animation: orbDrift2 25s ease-in-out infinite alternate;
 }
 .orb3 {
   position: absolute;
@@ -29,6 +31,20 @@
   background: radial-gradient(circle, rgba(244,173,18,0.08) 0%, transparent 70%);
   top: 40%; left: 50%;
   transform: translate(-50%, -50%);
+  animation: orbDrift3 18s ease-in-out infinite alternate;
+}
+
+@keyframes orbDrift1 {
+  0%   { transform: translate(0, 0); }
+  100% { transform: translate(15px, -10px); }
+}
+@keyframes orbDrift2 {
+  0%   { transform: translate(0, 0); }
+  100% { transform: translate(-10px, 12px); }
+}
+@keyframes orbDrift3 {
+  0%   { transform: translate(-50%, -50%) scale(1); }
+  100% { transform: translate(-50%, -50%) scale(1.15); }
 }
 .grid {
   position: absolute; inset: 0;
@@ -110,16 +126,17 @@
 .btnPrimary {
   display: inline-flex; align-items: center; justify-content: center;
   padding: 14px 32px;
-  background: var(--crimson); color: var(--ivory);
+  background: linear-gradient(135deg, var(--crimson) 0%, var(--crimson-light) 100%);
+  color: var(--ivory);
   font-size: 15px; font-weight: 600; letter-spacing: 0.04em;
   border-radius: var(--radius-md);
   border: 1px solid var(--crimson-light);
-  transition: background var(--transition), transform var(--transition), box-shadow var(--transition);
+  transition: transform var(--transition), box-shadow var(--transition);
+  box-shadow: 0 0 20px rgba(110, 29, 25, 0.2);
 }
 .btnPrimary:hover {
-  background: var(--crimson-light);
-  transform: translateY(-1px);
-  box-shadow: 0 8px 24px rgba(110,29,25,0.4);
+  transform: translateY(-2px);
+  box-shadow: 0 0 32px rgba(110, 29, 25, 0.4), 0 8px 24px rgba(0, 0, 0, 0.3);
 }
 .btnSecondary {
   display: inline-flex; align-items: center; justify-content: center;

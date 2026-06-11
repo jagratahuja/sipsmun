@@ -80,8 +80,17 @@ img {
 }
 
 ::selection {
-  background: var(--gold);
-  color: var(--charcoal);
+  background: var(--crimson);
+  color: var(--ivory);
+}
+
+:focus-visible {
+  outline: 2px solid var(--crimson);
+  outline-offset: 3px;
+}
+
+:focus:not(:focus-visible) {
+  outline: none;
 }
 
 ::-webkit-scrollbar { width: 6px; }

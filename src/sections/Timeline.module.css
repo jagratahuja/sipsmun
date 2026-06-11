@@ -1,10 +1,20 @@
-.section { padding: 100px 24px; }
+.section { padding: 120px 24px; }
 .inner { max-width: 1320px; margin: 0 auto; }
 .header { text-align: center; margin-bottom: 64px; }
 .label {
-  display: block; margin-bottom: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
   font-size: 12px; font-weight: 600;
   letter-spacing: 0.14em; text-transform: uppercase; color: var(--crimson);
+}
+.label::before {
+  content: '';
+  width: 24px;
+  height: 1.5px;
+  background: currentColor;
+  flex-shrink: 0;
 }
 .heading {
   font-family: var(--font-heading);

@@ -221,7 +221,8 @@
 
 .divider {
   border: 0;
-  border-top: 1px solid var(--border);
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(254, 253, 252, 0.08), transparent);
   margin: 48px 0 24px;
 }
 

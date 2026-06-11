@@ -35,7 +35,6 @@ export default function Timeline() {
                 </div>
                 <div className={styles.content}>
                   <span className={styles.milLabel}>{item.label}</span>
-                  <span className={styles.milSub}>Milestone</span>
                 </div>
               </div>
             </motion.div>
