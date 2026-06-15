@@ -109,6 +109,14 @@
 }
 .cardValueLink { transition: color var(--transition-fast); }
 .cardValueLink:hover { color: var(--gold); }
+.inlinePhoneLink {
+  color: var(--text-primary);
+  transition: color var(--transition-fast);
+  text-decoration: none;
+}
+.inlinePhoneLink:hover {
+  color: var(--gold);
+}
 .cardValueMuted { color: var(--text-muted); font-style: italic; }
 .cardAddress {
   white-space: nowrap;

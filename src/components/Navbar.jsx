@@ -11,6 +11,7 @@ const links = [
   { to: '/committees',  label: 'Committees' },
   { to: '/secretariat', label: 'Secretariat' },
   { to: '/contact',     label: 'Contact' },
+  { to: '/register',    label: 'Register' },
 ];
 
 export default function Navbar() {

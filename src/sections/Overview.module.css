@@ -9,13 +9,7 @@
   letter-spacing: 0.16em; text-transform: uppercase;
   color: var(--crimson);
 }
-.label::before {
-  content: '';
-  width: 24px;
-  height: 1.5px;
-  background: currentColor;
-  flex-shrink: 0;
-}
+
 .heading {
   font-family: var(--font-heading);
   font-size: clamp(40px, 6vw, 72px);
@@ -28,7 +22,7 @@
   font-size: 18px; line-height: 1.7;
   color: var(--text-secondary);
   max-width: 640px; margin: 0 auto;
-  text-align: left;
+  text-align: center;
 }
 @media (max-width: 640px) {
   .section { padding: 96px 18px; }

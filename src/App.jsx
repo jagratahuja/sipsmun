@@ -11,6 +11,10 @@ import SecretariatPage from './pages/SecretariatPage';
 import ContactPage from './pages/ContactPage';
 import AboutPage from './pages/AboutPage';
 import PrivacyPolicyPage from './pages/PrivacyPolicyPage';
+import ComingSoonPage from './pages/ComingSoonPage';
+import RegisterPage from './pages/RegisterPage';
+import BrochurePage from './pages/BrochurePage';
+import TermsPage from './pages/TermsPage';
 
 function ScrollProgress() {
   const { scrollYProgress } = useScroll();
@@ -56,6 +60,10 @@ function AnimatedRoutes() {
           <Route path="/secretariat" element={<SecretariatPage />} />
           <Route path="/contact" element={<ContactPage />} />
           <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
+          <Route path="/coming-soon" element={<ComingSoonPage />} />
+          <Route path="/register" element={<RegisterPage />} />
+          <Route path="/brochure" element={<BrochurePage />} />
+          <Route path="/terms" element={<TermsPage />} />
         </Routes>
       </motion.div>
     </AnimatePresence>

@@ -31,7 +31,7 @@ const items = [
   {
     label: 'Phone',
     value: conferenceContact.phone || 'Coming Soon',
-    href: conferenceContact.phone ? `tel:${conferenceContact.phone}` : undefined,
+    href: conferenceContact.phone && !conferenceContact.phone.includes('|') ? `tel:${conferenceContact.phone}` : undefined,
     placeholder: !conferenceContact.phone,
     icon: (
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
@@ -94,9 +94,8 @@ export default function ContactPage() {
           <span className={styles.label}>Hosted by {school.name}</span>
           <h1 className={styles.heading}>Contact</h1>
           <p className={styles.sub}>
-            Use the links below for location, school information, and official
-            SIPS MUN updates. Email and phone details will be published after
-            they are confirmed for the conference cycle.
+            Use the links below for location, school information, phone contacts, and official
+            SIPS MUN updates.
           </p>
         </motion.div>
       </div>
@@ -115,7 +114,21 @@ export default function ContactPage() {
               <div className={styles.cardIcon}>{item.icon}</div>
               <div className={styles.cardInfo}>
                 <span className={styles.cardLabel}>{item.label}</span>
-                {item.href ? (
+                {item.label === 'Phone' && typeof item.value === 'string' && item.value.includes('|') ? (
+                  <span className={styles.cardValue} style={{ whiteSpace: 'normal', width: '100%', wordBreak: 'break-word' }}>
+                    {item.value.split('|').map((part, index) => {
+                      const num = part.trim();
+                      return (
+                        <span key={index} style={{ display: 'inline-block', whiteSpace: 'nowrap' }}>
+                          {index > 0 && <span style={{ color: 'var(--text-muted)', margin: '0 8px' }}>|</span>}
+                          <a href={`tel:${num.replace(/\s+/g, '')}`} className={styles.inlinePhoneLink}>
+                            {num}
+                          </a>
+                        </span>
+                      );
+                    })}
+                  </span>
+                ) : item.href ? (
                   <a
                     href={item.href}
                     target="_blank"

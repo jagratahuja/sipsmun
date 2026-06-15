@@ -5,9 +5,9 @@ import styles from './SecretariatPage.module.css';
 const roleStyles = {
   'Secretary General': { bg: 'linear-gradient(135deg, #C0392B 0%, #D45A50 100%)', border: '#D45A50' },
   'Deputy Secretary General': { bg: 'linear-gradient(135deg, #C0392B 0%, #D45A50 100%)', border: '#D45A50' },
-  // Director General family -> crimson
-  'Director General': { bg: 'linear-gradient(135deg, #6E1D19 0%, #8B2420 100%)', border: '#9A342F' },
-  'Deputy Director General': { bg: 'linear-gradient(135deg, #6E1D19 0%, #8B2420 100%)', border: '#9A342F' },
+  // Director General family -> gold
+  'Director General': { bg: 'linear-gradient(135deg, #D4AF37 0%, #AA8222 100%)', border: '#FFD700' },
+  'Deputy Director General': { bg: 'linear-gradient(135deg, #D4AF37 0%, #AA8222 100%)', border: '#FFD700' },
   'Chief of Staff': { bg: 'linear-gradient(135deg, #511E42 0%, #6A3157 100%)', border: '#8B4E76' },
   'Head of Executive Board Affairs': { bg: 'linear-gradient(135deg, #7B2D28 0%, #A84B42 100%)', border: '#C56B61' },
   'USG of EB Affairs': { bg: 'linear-gradient(135deg, #7B2D28 0%, #A84B42 100%)', border: '#C56B61' },

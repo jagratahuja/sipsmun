@@ -6,8 +6,8 @@ import styles from './SecretariatSection.module.css';
 const rolePalette = {
   'Secretary General':              { bg: '#C0392B', border: '#D45A50' },
   'Deputy Secretary General':       { bg: '#C0392B', border: '#D45A50' },
-  'Director General':               { bg: '#6E1D19', border: '#9A342F' },
-  'Deputy Director General':        { bg: '#6E1D19', border: '#9A342F' },
+  'Director General':               { bg: '#B8860B', border: '#DAA520' },
+  'Deputy Director General':        { bg: '#B8860B', border: '#DAA520' },
   'Chief of Staff':                 { bg: '#511E42', border: '#7B3667' },
   'Head of Executive Board Affairs':{ bg: '#7B2D28', border: '#A94A44' },
   'Head of Delegate Affairs':       { bg: '#8A4A13', border: '#B86C24' },

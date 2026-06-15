@@ -159,6 +159,48 @@ export default function AboutPage() {
             </ul>
           </motion.article>
         </div>
+
+        {/* ── Official Messages ── */}
+        <motion.div
+          className={styles.messagesHeader}
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, margin: '-40px' }}
+          transition={{ duration: 0.5 }}
+        >
+          <span className={styles.kicker}>Official Messages</span>
+          <h2>Words from Our Leadership</h2>
+        </motion.div>
+
+        <div className={styles.messagesGrid}>
+          {[
+            { role: "Principal", name: 'Name to be announced', designation: 'Principal, Shah International School' },
+            { role: 'Faculty Advisors', name: 'Names to be announced', designation: 'Faculty Advisors' },
+            { role: 'Conference Coordinators', name: 'Names to be announced', designation: 'Conference Coordinators' },
+          ].map((person, index) => (
+            <motion.article
+              key={person.role}
+              className={styles.messageCard}
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, margin: '-30px' }}
+              transition={{ duration: 0.5, delay: index * 0.08 }}
+            >
+              <div className={styles.messageAvatar}>
+                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round">
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+                  <circle cx="12" cy="7" r="4" />
+                </svg>
+              </div>
+              <div className={styles.messageInfo}>
+                <h3 className={styles.messageRole}>{person.role}</h3>
+                <span className={styles.messageName}>{person.name}</span>
+                <span className={styles.messageDesignation}>{person.designation}</span>
+              </div>
+              <p className={styles.messageText}>Message coming soon</p>
+            </motion.article>
+          ))}
+        </div>
       </section>
     </div>
   );

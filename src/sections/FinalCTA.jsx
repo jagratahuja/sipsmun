@@ -1,31 +1,29 @@
+import { useState, useEffect, useMemo } from 'react';
 import { motion } from 'framer-motion';
-import { conference, SITE_STAGE } from '../data';
+import { Link } from 'react-router-dom';
+import { conference, registration } from '../data';
 import styles from './FinalCTA.module.css';
 
-const configs = {
-  A: {
-    heading: 'Stay in the Loop',
-    body: 'Follow us on Instagram for the latest updates, announcements, and behind-the-scenes content.',
-    primary: { label: 'Follow on Instagram', href: conference.instagram, ext: true },
-    secondary: null,
-  },
-  B: {
-    heading: 'Get the Brochure',
-    body: 'Download the official conference brochure for all committee details, delegate guidelines, and registration information.',
-    primary: { label: 'Download Brochure', href: '#resources', ext: false },
-    secondary: { label: 'Follow on Instagram', href: conference.instagram, ext: true },
-  },
-  C: {
-    heading: 'Ready to Represent?',
-    body: 'Applications are now open. Secure your committee seat and join 400 delegates from across the country.',
-    primary: { label: 'Apply Now', href: '#resources', ext: false },
-    secondary: { label: 'Download Brochure', href: '#resources', ext: false },
-  },
-};
+function useRegistrationStatus(targetISO) {
+  const target = useMemo(() => new Date(targetISO).getTime(), [targetISO]);
+  const [now, setNow] = useState(Date.now());
 
-const cfg = configs[SITE_STAGE];
+  useEffect(() => {
+    const id = setInterval(() => setNow(Date.now()), 60000); // check every minute is fine here
+    return () => clearInterval(id);
+  }, []);
+
+  return Date.now() >= target;
+}
 
 export default function FinalCTA() {
+  const isOpen = useRegistrationStatus(registration.openTime);
+
+  const heading = isOpen ? 'Ready to Represent?' : 'Stay in the Loop';
+  const body = isOpen
+    ? 'Applications are now open. Secure your committee seat and join delegates from across the country.'
+    : 'Follow us on Instagram for the latest updates, announcements, and behind-the-scenes content.';
+
   return (
     <section className={styles.section}>
       <div className={styles.orb} />
@@ -37,7 +35,7 @@ export default function FinalCTA() {
           viewport={{ once: true, margin: '-60px' }}
           transition={{ duration: 0.6 }}
         >
-          {cfg.heading}
+          {heading}
         </motion.h2>
         <motion.p
           className={styles.body}
@@ -46,7 +44,7 @@ export default function FinalCTA() {
           viewport={{ once: true, margin: '-60px' }}
           transition={{ duration: 0.6, delay: 0.1 }}
         >
-          {cfg.body}
+          {body}
         </motion.p>
         <motion.div
           className={styles.ctas}
@@ -55,22 +53,28 @@ export default function FinalCTA() {
           viewport={{ once: true, margin: '-60px' }}
           transition={{ duration: 0.6, delay: 0.2 }}
         >
-          <a
-            href={cfg.primary.href}
-            target={cfg.primary.ext ? '_blank' : undefined}
-            rel={cfg.primary.ext ? 'noopener noreferrer' : undefined}
-            className={styles.btnPrimary}
-          >
-            {cfg.primary.label}
-          </a>
-          {cfg.secondary && (
+          {isOpen ? (
+            <>
+              <Link to="/register" className={styles.btnPrimary}>
+                Apply Now
+              </Link>
+              <a
+                href={conference.instagram}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={styles.btnSecondary}
+              >
+                Follow on Instagram
+              </a>
+            </>
+          ) : (
             <a
-              href={cfg.secondary.href}
-              target={cfg.secondary.ext ? '_blank' : undefined}
-              rel={cfg.secondary.ext ? 'noopener noreferrer' : undefined}
-              className={styles.btnSecondary}
+              href={conference.instagram}
+              target="_blank"
+              rel="noopener noreferrer"
+              className={styles.btnPrimary}
             >
-              {cfg.secondary.label}
+              Follow on Instagram
             </a>
           )}
         </motion.div>

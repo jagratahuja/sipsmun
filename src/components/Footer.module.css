@@ -154,6 +154,17 @@
   transition: color var(--transition-fast);
 }
 
+.inlinePhoneLink {
+  color: var(--text-secondary);
+  transition: color var(--transition-fast);
+  text-decoration: none;
+}
+
+.inlinePhoneLink:hover {
+  color: var(--gold);
+  text-decoration: underline;
+}
+
 .contactLink:hover {
   color: var(--ivory);
 }

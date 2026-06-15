@@ -108,6 +108,16 @@ npm run build
 
 ## 🔢 Version History
 
+### v1.2.0-stable — 15 June 2026
+
+**Stable release for registrations, official messages, and core documents.**
+- **Registration Infrastructure:** Created `/register` page with a live countdown timer and automatic time-aware unlock, handling individual/institutional registration redirects.
+- **Brochure & Coming Soon Pages:** Added `/brochure` download page and `/coming-soon` redirect support for pending assets.
+- **Terms of Use Page:** Added a fully-styled `/terms` page with a sticky scroll-spying TOC sidebar (linked in footer).
+- **Official Messages Section:** Added a clean "Official Messages" grid to the About page for Principal, Faculty Advisors, and Conference Coordinators.
+- **Contact Details Update:** Fully integrated email `shahinternationalmun@gmail.com` and phone contacts (`+91 98994 50122` & `+91 95822 30401`) on the Contact page and footer with clean, separate clickable links.
+- **Address Formatting**: Corrected the school address to replace "Paschim Marg" with "Paschim Vihar".
+
 ### v1.0.0-stable — 8 June 2026
 
 **Initial stable release.**
@@ -144,13 +154,12 @@ npm run build
 
 ---
 
-## 🔮 Upcoming (v1.1+)
+## 🔮 Upcoming
 
-- Official email and phone number (currently "Coming Soon")
-- Committee agendas and official theme once confirmed
-- Brochure PDF download and registration flow
+- Final brochure PDF integration
 - Secretariat photographs
-- Final legal review of Privacy Policy before delegate registration opens
+- Principal, Faculty Advisors, and Conference Coordinators message texts & photos
+- Final committee agendas and official theme once confirmed
 
 ---
 

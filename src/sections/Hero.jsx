@@ -1,15 +1,33 @@
+import { useState, useEffect, useMemo } from 'react';
 import { motion } from 'framer-motion';
-import { conference, SITE_STAGE } from '../data';
+import { Link } from 'react-router-dom';
+import { conference, registration } from '../data';
 import styles from './Hero.module.css';
 
-const ctas = {
-  A: { primary: { label: 'Explore Conference', href: '#overview' },    secondary: { label: 'Follow on Instagram', href: conference.instagram, ext: true } },
-  B: { primary: { label: 'Download Brochure',  href: '#resources' },   secondary: { label: 'Follow on Instagram', href: conference.instagram, ext: true } },
-  C: { primary: { label: 'Apply Now',          href: '#resources' },   secondary: { label: 'Download Brochure',  href: '#resources', ext: false } },
-};
-const cta = ctas[SITE_STAGE];
+function useRegistrationStatus(targetISO) {
+  const target = useMemo(() => new Date(targetISO).getTime(), [targetISO]);
+  const [now, setNow] = useState(Date.now());
+
+  useEffect(() => {
+    const id = setInterval(() => setNow(Date.now()), 1000);
+    return () => clearInterval(id);
+  }, []);
+
+  return Date.now() >= target;
+}
 
 export default function Hero() {
+  const isOpen = useRegistrationStatus(registration.openTime);
+
+  const primaryCta = { label: 'Register Now', to: '/register' };
+
+  const openDate = new Date(registration.openTime);
+  const registrationDateStr = openDate.toLocaleDateString('en-IN', {
+    day: 'numeric',
+    month: 'long',
+    year: 'numeric',
+  });
+
   return (
     <section className={styles.hero}>
       <div className={styles.bg}>
@@ -41,6 +59,21 @@ export default function Hero() {
         </motion.p>
 
         <motion.div
+          className={styles.regBanner}
+          initial={{ opacity: 0, y: 12 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6, delay: 0.3 }}
+        >
+          {isOpen ? (
+            <span className={styles.regBannerOpen}>Delegate Applications Open</span>
+          ) : (
+            <span className={styles.regBannerSoon}>
+              Delegate Applications Opening Soon
+            </span>
+          )}
+        </motion.div>
+
+        <motion.div
           className={styles.poweredBy}
           initial={{ opacity: 0, y: 12 }}
           animate={{ opacity: 1, y: 0 }}
@@ -58,16 +91,16 @@ export default function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.5 }}
         >
-          <a href={cta.primary.href} className={styles.btnPrimary}>
-            {cta.primary.label}
-          </a>
+          <Link to={primaryCta.to} className={styles.btnPrimary}>
+            {primaryCta.label}
+          </Link>
           <a
-            href={cta.secondary.href}
-            target={cta.secondary.ext ? '_blank' : undefined}
-            rel={cta.secondary.ext ? 'noopener noreferrer' : undefined}
+            href={conference.instagram}
+            target="_blank"
+            rel="noopener noreferrer"
             className={styles.btnSecondary}
           >
-            {cta.secondary.label}
+            Follow on Instagram
           </a>
         </motion.div>
 

@@ -12,13 +12,7 @@
   font-size: 12px; font-weight: 600;
   letter-spacing: 0.14em; text-transform: uppercase; color: var(--crimson);
 }
-.label::before {
-  content: '';
-  width: 24px;
-  height: 1.5px;
-  background: currentColor;
-  flex-shrink: 0;
-}
+
 .heading {
   font-family: var(--font-heading);
   font-size: clamp(36px, 5vw, 60px); color: var(--ivory); margin-bottom: 12px;
@@ -36,16 +30,17 @@
   display: contents;
 }
 .card {
-  background: var(--charcoal-3);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-lg);
-  padding: 24px;
-  display: flex; flex-direction: column; gap: 14px;
+  background: linear-gradient(180deg, rgba(36,36,36,0.96) 0%, rgba(20,20,20,0.96) 100%);
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: var(--radius-xl);
+  padding: 32px 24px;
+  display: flex; flex-direction: column; gap: 16px;
+  align-items: center; text-align: center;
   transition: border-color var(--transition), background var(--transition), transform var(--transition), box-shadow var(--transition);
-  flex: 0 1 300px;
+  flex: 0 1 320px;
   width: 100%;
-  min-height: 200px;
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04), 0 4px 24px rgba(0, 0, 0, 0.25);
+  min-height: 220px;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04), 0 8px 32px rgba(0, 0, 0, 0.25);
 }
 .card:hover {
   border-color: var(--border-gold);
@@ -53,7 +48,7 @@
   transform: translateY(-4px) scale(1.01);
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06), 0 12px 32px rgba(0, 0, 0, 0.35);
 }
-.cardTop { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.cardTop { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; }
 .short {
   font-family: var(--font-heading);
   font-size: 32px; color: var(--crimson); letter-spacing: 0.04em;
@@ -83,7 +78,7 @@
 }
 .meta { display: flex; flex-direction: column; gap: 8px; margin-top: auto; }
 .audience { font-size: 12px; color: var(--text-muted); }
-.cats { display: flex; flex-wrap: wrap; gap: 4px; }
+.cats { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; }
 .cat {
   font-size: 11px; color: var(--text-muted);
   background: var(--charcoal-4);

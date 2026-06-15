@@ -15,10 +15,16 @@ export const conference = {
   ],
 };
 
+export const registration = {
+  openTime: '2026-06-15T22:00:00+05:30',   // 15 June 2026, 10:00 PM IST
+  individualFormUrl: 'https://forms.gle/aeevn82MEBUCPSw7A',
+  institutionalFormUrl: 'https://forms.gle/G3k72ydPrjSBP17t8',
+};
+
 export const school = {
   name: 'Shah International School',
   website: 'https://shahinternationalschool.com/',
-  address: 'Shah International School, Kanshi Ram Shah Marg, Paschim Marg, Next to Kendriya Vidyalaya, Ambica Vihar, Paschim Vihar, Delhi 110087',
+  address: 'Shah International School, Kanshi Ram Shah Marg, Paschim Vihar, Next to Kendriya Vidyalaya, Ambica Vihar, Paschim Vihar, Delhi 110087',
   mapsUrl: 'https://maps.app.goo.gl/GoNZDtER55RnmSmg7',
 };
 
@@ -29,8 +35,8 @@ export const partner = {
 };
 
 export const conferenceContact = {
-  email: null,
-  phone: null,
+  email: 'shahinternationalmun@gmail.com',
+  phone: '+91 98994 50122 | +91 95822 30401',
 };
 
 export const privacyPolicy = [
@@ -158,4 +164,77 @@ export const timeline = [
   { label: 'Applications Open',  date: 'Coming Soon',    status: 'upcoming', accent: '#8B2420' },
   { label: 'Conference Day 1',   date: '31 July 2026',  status: 'upcoming', accent: '#511E42' },
   { label: 'Conference Day 2',   date: '1 August 2026', status: 'upcoming', accent: '#C0392B' },
+];
+
+export const termsOfUse = [
+  {
+    id: 'acceptance-of-terms',
+    title: 'Acceptance of Terms',
+    body: 'By accessing and using the official SIPS MUN 2026 website (the "Website"), you agree to comply with and be bound by these Terms of Use. If you do not agree with any part of these terms, please discontinue use of the Website.',
+  },
+  {
+    id: 'website-purpose',
+    title: 'Website Purpose',
+    body: 'The Website exists to provide information regarding SIPS MUN 2026, an initiative of Shah International School. It serves as the official platform for conference-related information, including committee details, conference updates, executive board information, secretariat profiles, event schedules, registration access, and official announcements.\n\nThe Website is intended for students, teachers, parents, educational institutions, and other individuals interested in participating in or learning more about SIPS MUN 2026.',
+  },
+  {
+    id: 'delegate-registration',
+    title: 'Delegate Registration',
+    body: 'The Website does not directly process registrations, payments, or user accounts.\n\nDelegate, school, and participant registrations may be conducted through external platforms, including Google Forms and other third-party services selected by the organizing team.\n\nBy submitting a registration form through these platforms, you agree to comply with all conference policies, procedures, and eligibility requirements.\n\nRegistration does not guarantee allocation, acceptance, participation, or attendance at the conference. All applications remain subject to review, approval, and final decisions made by the organizing team.\n\nThe organizing team reserves the right to accept, reject, modify, or withdraw registrations where necessary.',
+  },
+  {
+    id: 'accuracy-of-information',
+    title: 'Accuracy of Information',
+    body: 'The organizing team makes reasonable efforts to ensure that information published on the Website is accurate and up to date.\n\nHowever, conference details may change from time to time, including but not limited to:\n\n• Committee agendas\n• Executive board assignments\n• Schedules\n• Venue information\n• Registration procedures\n• Conference policies\n\nThe organizers reserve the right to modify any information displayed on the Website without prior notice whenever necessary.',
+  },
+  {
+    id: 'conference-information',
+    title: 'Conference Information',
+    body: 'SIPS MUN 2026 is currently scheduled to be held on:\n\n**31 July 2026 – 1 August 2026**\n\nWhile every effort will be made to conduct the conference as planned, dates, schedules, formats, venues, and arrangements may be adjusted in exceptional circumstances.',
+  },
+  {
+    id: 'intellectual-property',
+    title: 'Intellectual Property',
+    body: 'Unless otherwise stated, all content available on the Website, including but not limited to:\n\n• Text\n• Graphics\n• Logos\n• Branding\n• Committee descriptions\n• Agendas\n• Documents\n• Website design elements\n• Images and media\n\nis the property of SIPS MUN 2026, Shah International School, or the respective content owners.\n\nContent may not be copied, reproduced, distributed, modified, republished, or used for commercial purposes without prior written permission from the organizers.',
+  },
+  {
+    id: 'acceptable-use',
+    title: 'Acceptable Use',
+    body: 'You agree to use the Website only for lawful and legitimate purposes.\n\nYou must not:\n\n• Attempt to gain unauthorized access to any part of the Website, its hosting infrastructure, or associated systems.\n• Interfere with or disrupt the operation, security, or availability of the Website.\n• Upload, transmit, or distribute malicious software, harmful code, or disruptive material.\n• Use automated tools or services in a manner that negatively affects the Website\'s performance or availability.\n• Misrepresent your identity or affiliation while interacting with the Website or registration systems.',
+  },
+  {
+    id: 'external-links',
+    title: 'External Links and Third-Party Services',
+    body: 'The Website may contain links to third-party websites and services, including but not limited to:\n\n• Google Forms\n• Google Maps\n• Instagram\n• Other official conference partners or service providers\n\nThese services are operated independently of SIPS MUN 2026.\n\nThe organizing team is not responsible for the content, policies, availability, security, or privacy practices of any third-party websites or services accessed through external links.\n\nUsers should review the applicable terms and privacy policies of such services before using them.',
+  },
+  {
+    id: 'event-modifications',
+    title: 'Event Modifications and Cancellation',
+    body: 'The organizers reserve the right to modify, postpone, relocate, reschedule, or cancel the conference, in whole or in part, if circumstances require.\n\nSuch circumstances may include, but are not limited to:\n\n• Safety concerns\n• Administrative decisions\n• Venue-related issues\n• Government directives\n• Technical limitations\n• Events beyond the reasonable control of the organizers\n\nAny significant updates will be communicated through official conference channels whenever possible.',
+  },
+  {
+    id: 'privacy',
+    title: 'Privacy',
+    body: 'Your use of the Website and any information submitted through registration forms is subject to the SIPS MUN 2026 Privacy Policy.\n\nPlease review the Privacy Policy to understand how information may be collected, used, stored, and protected.',
+  },
+  {
+    id: 'limitation-of-liability',
+    title: 'Limitation of Liability',
+    body: 'While the organizing team strives to maintain accurate and reliable information, the Website is provided on an "as available" basis.\n\nSIPS MUN 2026, Shah International School, members of the organizing team, faculty advisors, student leaders, volunteers, and affiliated partners shall not be responsible for any loss, inconvenience, interruption, or damages resulting from:\n\n• Use of the Website\n• Temporary unavailability of the Website\n• Technical errors\n• Reliance on information published on the Website\n• Changes to conference details\n\nNothing in these Terms excludes any rights that cannot legally be excluded under applicable law.',
+  },
+  {
+    id: 'contact-information',
+    title: 'Contact Information',
+    body: 'For questions regarding these Terms of Use, the Website, or SIPS MUN 2026, please contact:\n\n**Email:** shahinternationalmun@gmail.com\n\n**Instagram:** @sipsmun.2026_\n\nOfficial contact details may be updated periodically on the Website.',
+  },
+  {
+    id: 'governing-law',
+    title: 'Governing Law',
+    body: 'These Terms of Use shall be governed by and interpreted in accordance with the laws of India.\n\nAny disputes arising from the use of the Website or participation in conference-related activities shall be subject to the jurisdiction of the courts located in New Delhi, India.',
+  },
+  {
+    id: 'changes-to-terms',
+    title: 'Changes to These Terms',
+    body: 'The organizing team reserves the right to update, revise, or modify these Terms of Use at any time.\n\nAny updates will be published on this page with a revised "Last Updated" date.\n\nContinued use of the Website after such changes become effective constitutes acceptance of the revised Terms.',
+  },
 ];

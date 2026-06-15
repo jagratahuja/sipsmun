@@ -10,7 +10,10 @@ const navLinks = [
   { to: '/committees', label: 'Committees' },
   { to: '/secretariat', label: 'Secretariat' },
   { to: '/contact', label: 'Contact' },
+  { to: '/register', label: 'Register' },
+  { to: '/brochure', label: 'Brochure' },
   { to: '/privacy-policy', label: 'Privacy Policy' },
+  { to: '/terms', label: 'Terms & Conditions' },
 ];
 
 export default function Footer() {
@@ -89,12 +92,33 @@ export default function Footer() {
               </li>
               <li>
                 {conferenceContact.phone ? (
-                  <a href={`tel:${conferenceContact.phone}`} className={styles.contactLink}>
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={styles.contactIcon}>
-                      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.13 12.6a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.07 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
-                    </svg>
-                    <span>{conferenceContact.phone}</span>
-                  </a>
+                  conferenceContact.phone.includes('|') ? (
+                    <div className={styles.contactTextMuted} style={{ color: 'var(--text-secondary)' }}>
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={styles.contactIcon}>
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.13 12.6a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.07 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+                      </svg>
+                      <span style={{ fontSize: '13px', lineHeight: '1.4' }}>
+                        {conferenceContact.phone.split('|').map((part, index) => {
+                          const num = part.trim();
+                          return (
+                            <span key={index}>
+                              {index > 0 && <span style={{ color: 'var(--border)', margin: '0 4px' }}>|</span>}
+                              <a href={`tel:${num.replace(/\s+/g, '')}`} className={styles.inlinePhoneLink}>
+                                {num}
+                              </a>
+                            </span>
+                          );
+                        })}
+                      </span>
+                    </div>
+                  ) : (
+                    <a href={`tel:${conferenceContact.phone}`} className={styles.contactLink}>
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={styles.contactIcon}>
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.13 12.6a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.07 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+                      </svg>
+                      <span>{conferenceContact.phone}</span>
+                    </a>
+                  )
                 ) : (
                   <div className={styles.contactTextMuted}>
                     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={styles.contactIcon}>
