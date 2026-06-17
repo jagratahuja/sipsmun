@@ -133,7 +133,8 @@ export default function RegisterPage() {
                 href={registration.individualFormUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className={styles.btnPrimary}
+                className="btn-primary"
+                style={{ width: '100%', maxWidth: '320px' }}
               >
                 Individual Registration
               </a>
@@ -141,7 +142,8 @@ export default function RegisterPage() {
                 href={registration.institutionalFormUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className={styles.btnSecondary}
+                className="btn-secondary"
+                style={{ width: '100%', maxWidth: '320px' }}
               >
                 Institutional Registration
               </a>
@@ -150,13 +152,15 @@ export default function RegisterPage() {
             <>
               <Link
                 to="/coming-soon?title=Individual+Registration&message=The+delegate+application+form+will+be+available+here+shortly."
-                className={styles.btnPrimary}
+                className="btn-primary"
+                style={{ width: '100%', maxWidth: '320px' }}
               >
                 Individual Registration
               </Link>
               <Link
                 to="/coming-soon?title=Institutional+Registration&message=The+delegate+application+form+will+be+available+here+shortly."
-                className={styles.btnSecondary}
+                className="btn-secondary"
+                style={{ width: '100%', maxWidth: '320px' }}
               >
                 Institutional Registration
               </Link>

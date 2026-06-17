@@ -3,28 +3,33 @@
   --crimson-light: #8B2420;
   --gold: #C0392B;
   --gold-light: #D45A50;
-  --ivory: #FEFDFC;
+  --ivory: #FDFBF7;
   --ivory-dim: #E8E6E3;
   --burgundy: #4A0F0C;
   --purple: #511E42;
-  --charcoal: #121212;
-  --charcoal-2: #1A1A1A;
-  --charcoal-3: #222222;
+  --charcoal: #0B0B0B;
+  --charcoal-2: #161616;
+  --charcoal-3: #1E1E1E;
   --charcoal-4: #2A2A2A;
   --charcoal-5: #333333;
-  --text-primary: #FEFDFC;
-  --text-secondary: rgba(254, 253, 252, 0.7);
-  --text-muted: rgba(254, 253, 252, 0.45);
-  --border: rgba(254, 253, 252, 0.08);
+  --text-primary: #FDFBF7;
+  --text-secondary: rgba(253, 251, 247, 0.7);
+  --text-muted: rgba(253, 251, 247, 0.45);
+  --border: rgba(253, 251, 247, 0.08);
   --border-gold: rgba(192, 57, 43, 0.3);
-  --font-heading: 'Bebas Neue', sans-serif;
+  --font-heading: 'Instrument Serif', serif;
   --font-body: 'Inter', sans-serif;
-  --radius-sm: 6px;
-  --radius-md: 12px;
-  --radius-lg: 20px;
+  --radius-sm: 4px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
   --radius-xl: 32px;
-  --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-  --transition-fast: 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition: 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-fast: 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  
+  --space-sm: clamp(0.5rem, 1vw, 0.75rem);
+  --space-md: clamp(1rem, 2vw, 1.5rem);
+  --space-lg: clamp(2rem, 4vw, 3rem);
+  --space-xl: clamp(4rem, 8vw, 6rem);
 }
 
 *, *::before, *::after {
@@ -58,8 +63,9 @@ section {
 
 h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-heading);
-  line-height: 1.1;
-  letter-spacing: 0.02em;
+  line-height: 1.05;
+  letter-spacing: -0.01em;
+  font-weight: 400;
 }
 
 a {
@@ -72,6 +78,38 @@ button {
   border: none;
   background: none;
   font-family: var(--font-body);
+}
+
+.btn-primary {
+  display: inline-flex; align-items: center; justify-content: center;
+  padding: 14px 32px;
+  background: var(--text-primary);
+  color: var(--charcoal);
+  font-size: 15px; font-weight: 500; letter-spacing: 0.02em;
+  border-radius: var(--radius-xl);
+  transition: transform var(--transition), box-shadow var(--transition), background var(--transition);
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 10px 30px rgba(253, 251, 247, 0.15);
+  background: #ffffff;
+}
+
+.btn-secondary {
+  display: inline-flex; align-items: center; justify-content: center;
+  padding: 13px 28px;
+  background: transparent; color: var(--text-primary);
+  font-size: 15px; font-weight: 500; letter-spacing: 0.02em;
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--border);
+  transition: background var(--transition), border-color var(--transition), transform var(--transition);
+}
+
+.btn-secondary:hover {
+  background: rgba(253,251,247,0.06);
+  border-color: rgba(253,251,247,0.2);
+  transform: translateY(-2px) scale(1.02);
 }
 
 img {

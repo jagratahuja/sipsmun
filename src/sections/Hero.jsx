@@ -91,14 +91,14 @@ export default function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.5 }}
         >
-          <Link to={primaryCta.to} className={styles.btnPrimary}>
+          <Link to={primaryCta.to} className="btn-primary">
             {primaryCta.label}
           </Link>
           <a
             href={conference.instagram}
             target="_blank"
             rel="noopener noreferrer"
-            className={styles.btnSecondary}
+            className="btn-secondary"
           >
             Follow on Instagram
           </a>

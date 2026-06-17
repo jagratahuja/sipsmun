@@ -109,6 +109,16 @@ npm run build
 
 ## 🔢 Version History
 
+### v1.3.0-stable — 18 June 2026
+
+**World-Class Portfolio Experience Redesign**
+- **Foundation & Typography:** Overhauled the typographic system with **Instrument Serif** and **Inter**, using fluid `clamp()` sizing. Added global premium buttons (`.btn-primary`, `.btn-secondary`) with magnetic hover states.
+- **Global Architecture:** Upgraded `framer-motion` page transitions with bespoke spring-like physics. Redesigned the Footer into a massive "mega-footer". Enhanced the frosted glass Navbar with deeper blur and saturation.
+- **Hero & Homepage:** Introduced a "Diplomatic Hero" with an immense primary title and refined background orb animations. Redesigned the "By the Numbers" snapshot with deep glassmorphism and an ivory-to-transparent text gradient.
+- **Content Pages:** Upgraded the Secretariat avatars to high-end editorial headshots with a sophisticated, multi-layered dark border and drop shadow.
+- **Funnels:** Replaced local button components in the Registration and Brochure funnels with the new global premium magnetic buttons.
+- **Polish:** Ensured deep contrast constraints and spring physics consistency across all newly implemented components.
+
 ### v1.2.1-stable — 18 June 2026
 
 **Chore: SPA routing fix for direct subpage navigation.**

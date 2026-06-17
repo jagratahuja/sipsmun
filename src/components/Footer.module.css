@@ -2,7 +2,7 @@
   background: var(--charcoal-2);
   border-top: 1px solid var(--border);
   position: relative;
-  padding: 80px 24px 40px;
+  padding: 120px 24px 60px;
   overflow: hidden;
 }
 
@@ -12,7 +12,7 @@
   top: 0;
   left: 0;
   right: 0;
-  height: 3px;
+  height: 4px;
   background: linear-gradient(90deg, var(--crimson) 0%, var(--gold) 50%, var(--purple) 100%);
 }
 
@@ -23,41 +23,41 @@
 
 .grid {
   display: grid;
-  grid-template-columns: 2fr 1fr 1.2fr 1.5fr;
-  gap: 48px;
+  grid-template-columns: 2.5fr 1fr 1.2fr 1.5fr;
+  gap: 64px;
 }
 
 .brandCol {
   display: flex;
   flex-direction: column;
-  gap: 20px;
+  gap: 24px;
 }
 
 .logo {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 16px;
 }
 
 .logoMark {
-  width: 40px;
-  height: 40px;
+  width: 56px;
+  height: 56px;
   object-fit: contain;
   flex-shrink: 0;
 }
 
 .logoText {
   font-family: var(--font-heading);
-  font-size: 28px;
-  letter-spacing: 0.06em;
+  font-size: 42px;
+  letter-spacing: 0.04em;
   color: var(--ivory);
 }
 
 .description {
-  font-size: 14px;
+  font-size: 16px;
   color: var(--text-secondary);
-  line-height: 1.6;
-  max-width: 320px;
+  line-height: 1.7;
+  max-width: 400px;
 }
 
 .poweredBy {
