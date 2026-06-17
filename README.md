@@ -69,6 +69,7 @@ sipsmun/
 │   └── assets/            # School logo, Altior logo, favicons
 ├── documentation/         # Project documentation and changelog
 ├── package.json
+├── vercel.json            # SPA rewrite rules for Vercel deployment
 └── README.md
 ```
 
@@ -107,6 +108,11 @@ npm run build
 ---
 
 ## 🔢 Version History
+
+### v1.2.1-stable — 18 June 2026
+
+**Chore: SPA routing fix for direct subpage navigation.**
+- **Vercel Rewrite Config:** Added `vercel.json` with a catch-all rewrite rule so that directly opening subpages (e.g. `/register`, `/about`, `/terms`) no longer returns a 404. All routes now correctly serve `index.html` and let React Router handle client-side routing.
 
 ### v1.2.0-stable — 15 June 2026
 
