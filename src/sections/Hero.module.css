@@ -81,6 +81,7 @@
   font-weight: 400;
 }
 .titleYear {
+  display: block;
   font-family: var(--font-heading);
   font-size: clamp(48px, 10vw, 100px);
   color: var(--text-secondary);

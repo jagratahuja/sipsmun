@@ -24,7 +24,7 @@ export default function Footer() {
           {/* Brand Column */}
           <div className={styles.brandCol}>
             <div className={styles.logo}>
-              <img className={styles.logoMark} src={logoSrc} alt="Shah International School Logo" />
+              <img className={styles.logoMark} src={logoSrc} alt="Shah International School Logo" width="1280" height="1280" />
               <span className={styles.logoText}>SIPS MUN 2026</span>
             </div>
             <p className={styles.description}>
@@ -34,14 +34,14 @@ export default function Footer() {
             <div className={styles.poweredBy}>
               <span className={styles.poweredText}>Powered by</span>
               <a href={partner.website} target="_blank" rel="noopener noreferrer" className={styles.poweredLink}>
-                <img className={styles.altiorLogo} src="/assets/altior.webp" alt="Altior Group" />
+                <img className={styles.altiorLogo} src="/assets/altior.webp" alt="Altior Group" width="128" height="155" />
               </a>
             </div>
           </div>
 
           {/* Quick Links Column */}
           <div className={styles.linksCol}>
-            <h4 className={styles.colTitle}>Navigation</h4>
+            <p className={styles.colTitle}>Navigation</p>
             <ul className={styles.linkList}>
               {navLinks.map(({ to, label }) => (
                 <li key={to}>
@@ -59,7 +59,7 @@ export default function Footer() {
 
           {/* Contact & Connect Column */}
           <div className={styles.linksCol}>
-            <h4 className={styles.colTitle}>Connect</h4>
+            <p className={styles.colTitle}>Connect</p>
             <ul className={styles.contactList}>
               <li>
                 <a href={conference.instagram} target="_blank" rel="noopener noreferrer" className={styles.contactLink}>
@@ -133,7 +133,7 @@ export default function Footer() {
 
           {/* Venue Column */}
           <div className={styles.venueCol}>
-            <h4 className={styles.colTitle}>The Venue</h4>
+            <p className={styles.colTitle}>The Venue</p>
             <div className={styles.venueContent}>
               <p className={styles.schoolName}>{school.name}</p>
               <p className={styles.schoolAddress}>{school.address}</p>

@@ -61,15 +61,18 @@ A modern, premium conference website built to present SIPS MUN 2026 to prospecti
 sipsmun/
 ├── src/
 │   ├── components/        # Navbar, Footer, ScrollToTop
-│   ├── pages/             # Full subpages (About, Committees, Secretariat, Contact, Privacy Policy)
+│   ├── pages/             # Full subpages (About, Committees, Secretariat, Contact, Privacy Policy, Terms, Register, Brochure)
 │   ├── sections/          # Homepage sections (Hero, Snapshot, Overview, Committees, Timeline, Secretariat, Resources, FinalCTA)
-│   ├── data.js            # Central data model (conference, secretariat, committees, timeline, privacy policy)
+│   ├── data.js            # Central data model (conference, secretariat, committees, timeline, privacy policy, terms)
 │   └── index.css          # Global design tokens and base styles
 ├── public/
-│   └── assets/            # School logo, Altior logo, favicons
+│   ├── assets/            # School logo, Altior logo, favicons
+│   ├── robots.txt         # Search engine crawl directives
+│   ├── sitemap.xml        # XML sitemap for all public routes
+│   └── llms.txt           # AI discoverability file
 ├── documentation/         # Project documentation and changelog
 ├── package.json
-├── vercel.json            # SPA rewrite rules for Vercel deployment
+├── vercel.json            # SPA rewrite rules + security headers for Vercel deployment
 └── README.md
 ```
 
@@ -108,6 +111,15 @@ npm run build
 ---
 
 ## 🔢 Version History
+
+### v1.3.1-stable — 23 June 2026
+
+**SEO, Accessibility, Image Optimization, Security Headers & AI Discoverability**
+- **SEO:** Added `robots.txt` with sitemap directive and `sitemap.xml` covering all 9 public routes with canonical `https://www.sipsmun.in` URLs. Added Open Graph and Twitter Card meta tags plus `<link rel="canonical">` to `index.html`.
+- **Accessibility:** Added proper `<h1>` to the HomePage Hero section (previously missing — used `<span>` elements). Fixed Footer heading hierarchy by converting `<h4>` column titles to `<p>` elements to avoid skipping heading levels.
+- **Image Optimization:** Added explicit `width` and `height` attributes to all 6 `<img>` elements across Navbar, Footer, Hero, and About page to prevent Cumulative Layout Shift (CLS).
+- **AI Discoverability:** Created `llms.txt` with comprehensive conference information (dates, venue, committees, contact, all page URLs) for AI agent and LLM crawler discovery.
+- **Security Headers:** Added 5 production-safe HTTP security headers via `vercel.json`: `X-Frame-Options`, `X-Content-Type-Options`, `Referrer-Policy`, `Permissions-Policy`, and `Strict-Transport-Security`.
 
 ### v1.3.0-stable — 18 June 2026
 

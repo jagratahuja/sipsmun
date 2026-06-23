@@ -38,7 +38,7 @@ export default function AboutPage() {
         </div>
 
         <div className={styles.logoPanel} aria-label={`${school.name} logo`}>
-          <img src="/assets/School Logo-Photoroom.png" alt={school.name} />
+          <img src="/assets/School Logo-Photoroom.png" alt={school.name} width="1280" height="1280" />
         </div>
       </motion.section>
 
@@ -81,6 +81,8 @@ export default function AboutPage() {
                 src="/assets/altior.webp"
                 alt="Altior Group"
                 className={styles.partnerLogo}
+                width="128"
+                height="155"
               />
             </div>
             <p className={styles.partnerDesc}>

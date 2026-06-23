@@ -45,7 +45,7 @@ export default function Navbar() {
     <header className={`${styles.nav} ${scrolled ? styles.scrolled : ''}`}>
       <div className={styles.inner}>
         <NavLink to="/" className={styles.logo} onClick={closeMenu}>
-          <img className={styles.logoMark} src={logoSrc} alt="Shah International School" />
+          <img className={styles.logoMark} src={logoSrc} alt="Shah International School" width="1280" height="1280" />
           <span className={styles.logoText}>SIPS MUN 2026</span>
         </NavLink>
 

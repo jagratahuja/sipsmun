@@ -45,8 +45,9 @@ export default function Hero() {
           transition={{ duration: 0.7, delay: 0.1 }}
         >
           <span className={styles.titleSub}>Shah International School Presents</span>
-          <span className={styles.titleMain}>SIPS MUN</span>
-          <span className={styles.titleYear}>2026</span>
+          <h1 className={styles.titleMain}>
+            SIPS MUN<span className={styles.titleYear}>2026</span>
+          </h1>
         </motion.div>
 
         <motion.p
@@ -81,7 +82,7 @@ export default function Hero() {
         >
           <span className={styles.poweredText}>Powered by</span>
           <a href="https://altior.in" target="_blank" rel="noopener noreferrer" className={styles.poweredLink}>
-            <img src="/assets/altior.webp" className={styles.altiorLogo} alt="Altior Group" />
+            <img src="/assets/altior.webp" className={styles.altiorLogo} alt="Altior Group" width="128" height="155" />
           </a>
         </motion.div>
 
