@@ -66,7 +66,7 @@ export default function Hero() {
           transition={{ duration: 0.6, delay: 0.3 }}
         >
           {isOpen ? (
-            <span className={styles.regBannerOpen}>Delegate Applications Open</span>
+            <span className={styles.regBannerOpen}>Delegate Applications Open • Closes 20 July</span>
           ) : (
             <span className={styles.regBannerSoon}>
               Delegate Applications Opening Soon
@@ -95,12 +95,28 @@ export default function Hero() {
           <Link to={primaryCta.to} className="btn-primary">
             {primaryCta.label}
           </Link>
+          <Link to="/brochure" className="btn-secondary">
+            View Brochure
+          </Link>
+        </motion.div>
+
+        <motion.div
+          className={styles.igWrapper}
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ duration: 0.6, delay: 0.6 }}
+        >
           <a
             href={conference.instagram}
             target="_blank"
             rel="noopener noreferrer"
-            className="btn-secondary"
+            className={styles.igLink}
           >
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+            </svg>
             Follow on Instagram
           </a>
         </motion.div>

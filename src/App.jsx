@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
+import { BrowserRouter, Routes, Route, useLocation, Navigate } from 'react-router-dom';
 import { AnimatePresence, motion, useScroll, useSpring } from 'framer-motion';
 import { Analytics } from '@vercel/analytics/react';
 import { SpeedInsights } from '@vercel/speed-insights/react';
@@ -14,6 +14,7 @@ import PrivacyPolicyPage from './pages/PrivacyPolicyPage';
 import ComingSoonPage from './pages/ComingSoonPage';
 import RegisterPage from './pages/RegisterPage';
 import BrochurePage from './pages/BrochurePage';
+import FAQPage from './pages/FAQPage';
 import TermsPage from './pages/TermsPage';
 
 function ScrollProgress() {
@@ -63,6 +64,8 @@ function AnimatedRoutes() {
           <Route path="/coming-soon" element={<ComingSoonPage />} />
           <Route path="/register" element={<RegisterPage />} />
           <Route path="/brochure" element={<BrochurePage />} />
+          <Route path="/faq" element={<FAQPage />} />
+          <Route path="/faqs" element={<Navigate to="/faq" replace />} />
           <Route path="/terms" element={<TermsPage />} />
         </Routes>
       </motion.div>

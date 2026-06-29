@@ -4,8 +4,8 @@ import Overview from '../sections/Overview';
 import CommitteesSection from '../sections/CommitteesSection';
 import Timeline from '../sections/Timeline';
 import SecretariatSection from '../sections/SecretariatSection';
+import FAQSection from '../sections/FAQSection';
 import Resources from '../sections/Resources';
-import FinalCTA from '../sections/FinalCTA';
 
 export default function HomePage() {
   return (
@@ -17,7 +17,7 @@ export default function HomePage() {
       <Timeline />
       <SecretariatSection />
       <Resources />
-      <FinalCTA />
+      <FAQSection />
     </>
   );
 }

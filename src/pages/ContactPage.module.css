@@ -119,9 +119,11 @@
 }
 .cardValueMuted { color: var(--text-muted); font-style: italic; }
 .cardAddress {
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
+  white-space: normal;
+  overflow: visible;
+  text-overflow: clip;
+  word-break: break-word;
+  line-height: 1.5;
 }
 .notice {
   background: var(--charcoal-2);

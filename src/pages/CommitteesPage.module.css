@@ -26,10 +26,9 @@
 .sub { font-size: 17px; color: var(--text-secondary); max-width: 520px; margin: 0 auto; line-height: 1.6; }
 .content { max-width: 1080px; margin: 0 auto; padding: 64px 24px; }
 .grid {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 20px;
-  justify-content: center;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 24px;
   max-width: 1040px;
   margin: 0 auto;
 }
@@ -43,7 +42,6 @@
   padding: 32px;
   display: flex; flex-direction: column; gap: 16px;
   transition: border-color var(--transition), transform var(--transition), box-shadow var(--transition);
-  flex: 0 1 320px;
   width: 100%;
   min-height: 240px;
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04), 0 4px 24px rgba(0, 0, 0, 0.25);
@@ -114,16 +112,10 @@
   .heading { font-size: clamp(46px, 15vw, 64px); }
   .sub { font-size: 15px; }
   .content { padding: 44px 18px 64px; }
-  .row {
-    width: 100%;
-    flex-direction: column;
-    align-items: center;
-    flex-wrap: nowrap;
+  .grid {
+    grid-template-columns: 1fr;
   }
   .card {
-    width: 100%;
-    max-width: 380px;
-    min-height: auto;
     padding: 26px 22px;
   }
   .agendaRow {

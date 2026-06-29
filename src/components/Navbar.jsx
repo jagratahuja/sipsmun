@@ -10,8 +10,10 @@ const links = [
   { to: '/about',       label: 'About' },
   { to: '/committees',  label: 'Committees' },
   { to: '/secretariat', label: 'Secretariat' },
-  { to: '/contact',     label: 'Contact' },
+  { to: '/brochure',    label: 'Brochure' },
   { to: '/register',    label: 'Register' },
+  { to: '/faq',         label: 'FAQ' },
+  { to: '/contact',     label: 'Contact' },
 ];
 
 export default function Navbar() {

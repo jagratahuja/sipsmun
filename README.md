@@ -112,6 +112,17 @@ npm run build
 
 ## 🔢 Version History
 
+### v1.4.0-stable — 29 June 2026
+
+**Brochure & FAQ Release, Information Architecture Polish**
+- **Brochure Page:** Upgraded the PDF viewer to an "award-winning" continuous scroll experience. Replaced the generic Quick Facts grid with a sleek, horizontal icon banner.
+- **Hero & Navbar:** Prioritized "View Brochure" as the primary Hero CTA. Switched the Instagram CTA to a subtle icon link below. Added "Secretariat" back into the Navbar directly after Committees. Added closing date to the Registration Open banner.
+- **Information Architecture:** Reordered the Homepage to prioritize "Delegate Resources" above the FAQ. Removed redundant CTA and Brochure sections.
+- **FAQ:** Refactored the Accordion component to support "one-open-at-a-time" behavior. Clarified the dress code to allow delegates to choose between Western and Indian Formals for Day 1 and Day 2 according to their preference.
+- **Committees Cards:** Migrated committee cards to CSS Grid for flawless responsiveness and alignment.
+- **Contact Page:** Fixed a bug causing the long school address to clip or truncate on mobile; it now wraps elegantly.
+- **Global Data:** Updated delegate count to "300+", labeled invited schools as "Schools Invited", and corrected timeline event dates.
+
 ### v1.3.1-stable — 23 June 2026
 
 **SEO, Accessibility, Image Optimization, Security Headers & AI Discoverability**

@@ -1,0 +1,67 @@
+.accordion {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  margin-bottom: 12px;
+  background: rgba(253, 251, 247, 0.02);
+  overflow: hidden;
+  transition: border-color var(--transition);
+}
+
+.accordion:hover {
+  border-color: rgba(253, 251, 247, 0.15);
+}
+
+.accordion.open {
+  border-color: var(--crimson);
+  background: rgba(110, 29, 25, 0.05);
+}
+
+.header {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px;
+  background: none;
+  border: none;
+  color: var(--text-primary);
+  font-size: 16px;
+  font-weight: 500;
+  text-align: left;
+  cursor: pointer;
+}
+
+.question {
+  padding-right: 16px;
+  line-height: 1.4;
+}
+
+.icon {
+  flex-shrink: 0;
+  transition: transform 0.3s ease;
+  color: var(--text-secondary);
+}
+
+.open .icon {
+  transform: rotate(180deg);
+  color: var(--crimson);
+}
+
+.contentWrapper {
+  overflow: hidden;
+}
+
+.content {
+  padding: 0 20px 20px;
+  color: var(--text-secondary);
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.content p {
+  margin-bottom: 8px;
+}
+
+.content p:last-child {
+  margin-bottom: 0;
+}

@@ -12,6 +12,7 @@ const navLinks = [
   { to: '/contact', label: 'Contact' },
   { to: '/register', label: 'Register' },
   { to: '/brochure', label: 'Brochure' },
+  { to: '/faq', label: 'FAQ' },
   { to: '/privacy-policy', label: 'Privacy Policy' },
   { to: '/terms', label: 'Terms & Conditions' },
 ];

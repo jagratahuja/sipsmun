@@ -3,8 +3,8 @@ import { conference, partner, school } from '../data';
 import styles from './AboutPage.module.css';
 
 const highlights = [
-  { value: '400+', label: 'Expected Delegates' },
-  { value: '30+', label: 'Schools To Be Invited' },
+  { value: '300+', label: 'Expected Delegates' },
+  { value: '30+', label: 'Schools Invited' },
   { value: '5', label: 'Committees' },
   { value: '2', label: 'Conference Days' },
 ];

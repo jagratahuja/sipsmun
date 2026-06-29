@@ -51,7 +51,7 @@
 * **Head of Delegate Affairs:** Himanshi Jangid
 * **Head of Logistics:** Aarav Pahalwan
 * **Head of Social Media:** Ishaan Shah
-* **Head of Organizing Committee:** Ayush Gulati
+* **Head of Organizing Committee:** Aayush Gulati
 
 ### Under Secretary Generals (USGs)
 * **USG of EB Affairs:** Anaya Gulati
