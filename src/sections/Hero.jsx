@@ -16,8 +16,33 @@ function useRegistrationStatus(targetISO) {
   return Date.now() >= target;
 }
 
+function useCountdown(targetISO) {
+  const target = useMemo(() => new Date(targetISO).getTime(), [targetISO]);
+  const [now, setNow] = useState(Date.now());
+
+  useEffect(() => {
+    const id = setInterval(() => setNow(Date.now()), 1000);
+    return () => clearInterval(id);
+  }, []);
+
+  const diff = target - now;
+  if (diff <= 0) return 'Registration Closed';
+
+  const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+  const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+  const totalHours = Math.floor(diff / (1000 * 60 * 60));
+  const minutes = Math.floor((diff / 1000 / 60) % 60);
+  const seconds = Math.floor((diff / 1000) % 60);
+
+  if (days >= 2) {
+    return `Registration closing in ${days} days ${hours} hours ${minutes} min`;
+  }
+  return `Registration closing in ${totalHours} hours ${minutes} min ${seconds} sec`;
+}
+
 export default function Hero() {
   const isOpen = useRegistrationStatus(registration.openTime);
+  const countdownText = useCountdown('2026-07-20T23:59:59+05:30');
 
   const primaryCta = { label: 'Register Now', to: '/register' };
 
@@ -66,7 +91,7 @@ export default function Hero() {
           transition={{ duration: 0.6, delay: 0.3 }}
         >
           {isOpen ? (
-            <span className={styles.regBannerOpen}>Delegate Applications Open • Closes 20 July</span>
+            <span className={styles.regBannerOpen}>{countdownText}</span>
           ) : (
             <span className={styles.regBannerSoon}>
               Delegate Applications Opening Soon

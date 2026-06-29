@@ -112,6 +112,12 @@ npm run build
 
 ## 🔢 Version History
 
+### v1.4.1-stable — 29 June 2026
+
+**Live Countdown & Brochure Simplicity Polish**
+- **Live Registration Countdown:** Upgraded the homepage Registration banner to feature a live, second-by-second countdown timer leading up to the July 20 midnight deadline. Intelligently switches format from Days/Hours/Minutes to Hours/Minutes/Seconds in the final 48 hours.
+- **Brochure Focus:** Simplified the Brochure page by removing all extraneous copy and quick facts, dedicating the entire view to the PDF viewer and download/share actions.
+
 ### v1.4.0-stable — 29 June 2026
 
 **Brochure & FAQ Release, Information Architecture Polish**

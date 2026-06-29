@@ -63,43 +63,7 @@ export default function BrochurePage() {
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.7 }}
       >
-        <span className={styles.label}>{conference.name}</span>
         <h1 className={styles.heading}>Conference Brochure</h1>
-        <p className={styles.description}>
-          The official information packet containing committee details, delegate
-          guidelines, and everything you need to prepare for {conference.name}.
-        </p>
-
-        <div className={styles.quickFactsBanner}>
-          <div className={styles.factItem}>
-            <span className={styles.factIcon}>📍</span>
-            <div className={styles.factText}>
-              <span className={styles.factLabel}>Venue</span>
-              <span className={styles.factValue}>{conference.venue}</span>
-            </div>
-          </div>
-          <div className={styles.factItem}>
-            <span className={styles.factIcon}>📅</span>
-            <div className={styles.factText}>
-              <span className={styles.factLabel}>Dates</span>
-              <span className={styles.factValue}>{conference.dates}</span>
-            </div>
-          </div>
-          <div className={styles.factItem}>
-            <span className={styles.factIcon}>⏳</span>
-            <div className={styles.factText}>
-              <span className={styles.factLabel}>Deadline</span>
-              <span className={styles.factValue}>{deadlineStr}</span>
-            </div>
-          </div>
-          <div className={styles.factItem}>
-            <span className={styles.factIcon}>💳</span>
-            <div className={styles.factText}>
-              <span className={styles.factLabel}>Fees</span>
-              <span className={styles.factValue}>₹1600 (Inst) / ₹1800 (Indv)</span>
-            </div>
-          </div>
-        </div>
 
         <div className={styles.actions}>
           <a
