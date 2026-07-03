@@ -137,25 +137,25 @@ export const committees = [
 
 export const secretariat = {
   core: [
-    { initials: 'TS', name: 'Tathagat Singh', title: 'Secretary General' },
-    { initials: 'JA', name: 'Jagrat Ahuja', title: 'Director General' },
-    { initials: 'IK', name: 'Ishveen Kaur', title: 'Deputy Secretary General' },
-    { initials: 'SM', name: 'Siya Mittal', title: 'Deputy Director General' },
-    { initials: 'NK', name: 'Naitik Khandelwal', title: 'Chief of Staff' },
+    { initials: 'TS', name: 'Tathagat Singh', title: 'Secretary General', image: '/assets/secretariat pics final/Tathagat Singh.webp' },
+    { initials: 'JA', name: 'Jagrat Ahuja', title: 'Director General', image: '/assets/secretariat pics final/Jagrat Ahuja.webp' },
+    { initials: 'IK', name: 'Ishveen Kaur', title: 'Deputy Secretary General', image: '/assets/secretariat pics final/Ishveen Kaur.webp' },
+    { initials: 'SM', name: 'Siya Mittal', title: 'Deputy Director General', image: '/assets/secretariat pics final/Siya Mittal.webp' },
+    { initials: 'NK', name: 'Naitik Khandelwal', title: 'Chief of Staff', image: '/assets/secretariat pics final/Naitik Khandelwal.webp' },
   ],
   heads: [
-    { initials: 'MB', name: 'Manasvi Banga', title: 'Head of Executive Board Affairs' },
-    { initials: 'HJ', name: 'Himanshi Jangid', title: 'Head of Delegate Affairs' },
-    { initials: 'AP', name: 'Aarav Pahalwan', title: 'Head of Logistics' },
-    { initials: 'IS', name: 'Ishaan Shah', title: 'Head of Social Media' },
-    { initials: 'AG', name: 'Aayush Gulati', title: 'Head of Organizing Committee' },
+    { initials: 'MB', name: 'Manasvi Banga', title: 'Head of Executive Board Affairs', image: '/assets/secretariat pics final/Manasvi Banga.webp' },
+    { initials: 'HJ', name: 'Himanshi Jangid', title: 'Head of Delegate Affairs', image: '/assets/secretariat pics final/Himanshi Jangid.webp' },
+    { initials: 'AP', name: 'Aarav Pahalwan', title: 'Head of Logistics', image: '/assets/secretariat pics final/Aarav Pahalwan.webp' },
+    { initials: 'IS', name: 'Ishaan Shah', title: 'Head of Social Media', image: '/assets/secretariat pics final/Ishaan Shah.webp' },
+    { initials: 'AG', name: 'Aayush Gulati', title: 'Head of Organizing Committee', image: '/assets/secretariat pics final/Aayush Gulati.webp' },
   ],
   usgs: [
-    { initials: 'AG', name: 'Anaya Gulati', title: 'USG of EB Affairs' },
-    { initials: 'SV', name: 'S. Venkatraman', title: 'USG of Delegate Affairs' },
-    { initials: 'VS', name: 'Varsha Singh', title: 'USG of Logistics' },
-    { initials: 'AK', name: 'Asees Kaur', title: 'USG of Social Media' },
-    { initials: 'D', name: 'Deepika', title: 'USG of Organizing Committee' },
+    { initials: 'AG', name: 'Anaya Gulati', title: 'USG of EB Affairs', image: '/assets/secretariat pics final/Anaya Gulati.webp' },
+    { initials: 'SV', name: 'S. Venkatraman', title: 'USG of Delegate Affairs', image: '/assets/secretariat pics final/S. Venkatraman.webp' },
+    { initials: 'VS', name: 'Varsha Singh', title: 'USG of Logistics', image: '/assets/secretariat pics final/Varsha Singh.webp' },
+    { initials: 'AK', name: 'Asees Kaur', title: 'USG of Social Media', image: '/assets/secretariat pics final/Asees Kaur.webp' },
+    { initials: 'D', name: 'Deepika', title: 'USG of Organizing Committee', image: '/assets/secretariat pics final/Deepika.webp' },
   ],
 };
 

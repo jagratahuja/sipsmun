@@ -25,7 +25,7 @@ function resolveRoleStyle(title) {
   return roleStyles[title] || roleStyles['Head of Executive Board Affairs'];
 }
 
-function Card({ initials, name, title, delay, large }) {
+function Card({ initials, name, title, delay, large, image }) {
   const roleStyle = resolveRoleStyle(title);
   const isLeader = title === 'Secretary General' || title === 'Director General';
   return (
@@ -39,7 +39,7 @@ function Card({ initials, name, title, delay, large }) {
       style={{ '--card-border': roleStyle.border }}
     >
       <div className={styles.avatar} style={{ background: roleStyle.bg }}>
-        {initials}
+        {image ? <img src={image} alt={name} style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center top', borderRadius: 'inherit' }} /> : initials}
       </div>
       <div className={styles.info}>
         <span className={styles.name}>{name}</span>

@@ -2,7 +2,7 @@ import { NavLink } from 'react-router-dom';
 import { conference, school, partner, conferenceContact } from '../data';
 import styles from './Footer.module.css';
 
-const logoSrc = '/assets/School%20Logo-Photoroom.png';
+const logoSrc = '/assets/School%20Logo.webp';
 
 const navLinks = [
   { to: '/', label: 'Home' },

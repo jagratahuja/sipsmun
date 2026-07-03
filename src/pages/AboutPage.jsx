@@ -38,7 +38,7 @@ export default function AboutPage() {
         </div>
 
         <div className={styles.logoPanel} aria-label={`${school.name} logo`}>
-          <img src="/assets/School Logo-Photoroom.png" alt={school.name} width="1280" height="1280" />
+          <img src="/assets/School Logo.webp" alt={school.name} width="1280" height="1280" />
         </div>
       </motion.section>
 

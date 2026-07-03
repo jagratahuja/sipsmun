@@ -3,7 +3,7 @@ import { NavLink } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import styles from './Navbar.module.css';
 
-const logoSrc = '/assets/School%20Logo-Photoroom.png';
+const logoSrc = '/assets/School%20Logo.webp';
 
 const links = [
   { to: '/',            label: 'Home' },

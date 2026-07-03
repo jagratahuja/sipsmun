@@ -16,14 +16,14 @@ const rolePalette = {
   'Head of Organizing Committee':   { bg: '#2F5C3B', border: '#4B8158' },
 };
 
-function Card({ initials, name, title }) {
+function Card({ initials, name, title, image }) {
   const role = rolePalette[title] || rolePalette['Head of Executive Board Affairs'];
   const leader = title === 'Secretary General' || title === 'Director General';
   const large = arguments[0].large;
   return (
     <div className={`${styles.card} ${leader ? styles.cardLeader : ''} ${large ? styles.cardLeaderLarge : ''}`} style={{ '--card-border': role.border }}>
       <div className={styles.avatar} style={{ background: role.bg }}>
-        {initials}
+        {image ? <img src={image} alt={name} style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center top', borderRadius: 'inherit' }} /> : initials}
       </div>
       <div className={styles.info}>
         <span className={styles.name}>{name}</span>
