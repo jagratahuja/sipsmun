@@ -81,7 +81,7 @@ export const faqs = [
     id: 'q10',
     category: 'committees',
     question: 'What is the dress code?',
-    answer: 'The dress code includes Western Formals and Indian Formals. Delegates may choose which to wear on Day 1 and Day 2 according to their preference.',
+    answer: 'Day 1: Indian Formals\nDay 2: Western Formals',
   },
   {
     id: 'q12',
