@@ -25,7 +25,7 @@ The frontend uses React, Vite, CSS Modules, Framer Motion and React-PDF.
 
 ## Run locally
 
-Use Node.js 18 or later and npm.
+Use Node.js 24 and npm 11.
 
 ```bash
 npm ci
